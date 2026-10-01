@@ -1,0 +1,1756 @@
+{
+  "images_evaluated": 1100,
+  "accuracy": 0.7781818181818182,
+  "confusion_matrix_labels": [
+    "alcohol",
+    "non_alcohol"
+  ],
+  "confusion_matrix": [
+    [
+      306,
+      244
+    ],
+    [
+      0,
+      550
+    ]
+  ],
+  "classification_report": {
+    "alcohol": {
+      "precision": 1.0,
+      "recall": 0.5563636363636364,
+      "f1-score": 0.7149532710280374,
+      "support": 550.0
+    },
+    "non_alcohol": {
+      "precision": 0.6926952141057935,
+      "recall": 1.0,
+      "f1-score": 0.8184523809523809,
+      "support": 550.0
+    },
+    "accuracy": 0.7781818181818182,
+    "macro avg": {
+      "precision": 0.8463476070528968,
+      "recall": 0.7781818181818182,
+      "f1-score": 0.7667028259902091,
+      "support": 1100.0
+    },
+    "weighted avg": {
+      "precision": 0.8463476070528968,
+      "recall": 0.7781818181818182,
+      "f1-score": 0.7667028259902091,
+      "support": 1100.0
+    }
+  },
+  "error_count": 244,
+  "errors": [
+    {
+      "file_name": "0001a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "chAnpa 013 Mo Damais chAmga @n2 ~9 pqmaibs"
+    },
+    {
+      "file_name": "0003a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Dont Ims9 0ob now Te3TEJEE3Z7E pemim Cnco ezmm 6d  Iwon Dane Jdd Mmmen Dont( 'mSS '@@ nowl TpanedIZTC pemim Gne ezmm  051 won Jbznocm Jtedzt Mi39]"
+    },
+    {
+      "file_name": "0004a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "QHAMAVAWAX 'DMAV aed KAWANANAIO Jaatan OEdeDurer Naxdl Jear MQIAMAMAWAY  MOMAV KAWANANAKO  oade ouiey Nako4 "
+    },
+    {
+      "file_name": "0005a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Douftmisslimited editionlited editiom port imported bstialeeiflod bafoquisuoqwofibobsfiallaofibs Duftmiss[ited editionlnited editiompout imported betimfleeimfuod bafoqulsoquofibobobiulaozibe"
+    },
+    {
+      "file_name": "0008a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ont miss taste specal event port 16 8*1m  9136] poq? Insv9 Jioq ont miss taste sper event port 16 8/m 9136} J1oq"
+    },
+    {
+      "file_name": "0009a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Get eadyfor smoothwhbhoypaty 8) koqretwioonervooo Get ready for smooth whbskeyparty 83 Vpqvedlv mboonewovbps"
+    },
+    {
+      "file_name": "0010a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Don t miss LRZD HUW chArnaCaE gheck eeim Jnoq WoIn @Eie, 45365 HADeccaAd5 Don t miss eRaD nOw chAmnaCaE Ureck e2im Joq WOn d6EI 433r5  ADeacAd)"
+    },
+    {
+      "file_name": "0017a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "or Get Teady Kulen checke run Soeli 6 Ao} 7ir 493 Vbsat UDa Elogto Yapi; ~Mast? for Get Teady Incene checke tune Sag$ 493 ~Vbua Fo} Tpea Mosns Ybi; ~esu"
+    },
+    {
+      "file_name": "0019a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Iag3r/ special bar Try W JEepl Iboeqe Ibd Iag3r / special bar Try U JEpal Ibjoeqe Id"
+    },
+    {
+      "file_name": "0021a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "gni wne gni wne"
+    },
+    {
+      "file_name": "0023a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "mportey jaCk @NDL TRUSI Vaniels nichthz 8 1 Tre Hihonn Rpivoc}\" 43pi Zloinn - 9adiaDin 4 1 IZYT qaar ID Teeytuan impertes iacr TRUS  Janiels nichth 6 1 Try Huhidald EL Hataun 0eieclai Teurt 513p1 elonnn ShainDiti 4 1 Eil Qaat Ia Teeumurd"
+    },
+    {
+      "file_name": "0024a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "2remnsb sbelwovbl} eiesJVl Trytaste flavorjack danels zlemnsb sbelwov6M} etesjVit Tytaste lavorJack danens"
+    },
+    {
+      "file_name": "0026a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": ""
+    },
+    {
+      "file_name": "0028a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "@iMiJt9O9 hoitiog PORTLIMITE DDITION (IMIt9O ' Homtio PORTLIMITE DITION"
+    },
+    {
+      "file_name": "0031a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Get re~ y for premlunKypp tioz# 6 JpreqyYrlyks1q 1ot V`91 J93 Get radely for pren {unkseredone #ieoredynlyrna1q 10} vensr1o3"
+    },
+    {
+      "file_name": "0032a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": ""
+    },
+    {
+      "file_name": "0033a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "[xhllhaus-Faz Lirmatslotz  Hbe sDL Keneoo Wmlerthu (Shalmhausen , 'Flughalen , imported L Nui nglsipul] $ JR: pelatemnij  Iotejisdua Atoya aheb @s2veillcd2 ] eltl sroqmi; Ckn Gol [xhallhause -Flaz Lnmabolutz Aberfepl MWwnlerhvc FKkalhausen  Fluqjalen , iaported Kutt JER' del dsmniy Jnn lJodu; Ialzt dszuerillsiz2 ] blhn # Elthe Lroqaal Cill"
+    },
+    {
+      "file_name": "0036a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ck flaver Teme edition our3g Che S) evpft fAY coitibe aoll ~icio e03 ck fave Foi edition our3s Che X3 Ayei cay Icitib Le Also edo"
+    },
+    {
+      "file_name": "0037a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "33 Stan Carc Re7unt budugiSer Caetro IMaywaz CC IVu7sn_ 4oeioubud \"011222 Gastro rdu budugiSzr KayMn CC T5U75 hoeioubud \"81432"
+    },
+    {
+      "file_name": "0039a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Toshiki Matsuya Nike Junidr Tour vsta Natidnal Masters Fanio Oetmonim Aare _ Try ev en tport z19126M Iendiibh aizu 1u0T n0inul gxiM 6yuzJeM iXirzot Tin Aeetonanlmm UMI] V9 n9 Jioq ] Toshiki Matsuya Nike Junidr Tour Vsta Natidnal Masters Fnln Iee c t Mni Et Try ev en tport V9 z19j26k lendijeh aizu IuoT 10inul axix GYuzJeM iXirzot eni 48 (IHEQIEEAS] O1DAA W n9 Jioq ]"
+    },
+    {
+      "file_name": "0041a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "WOkN\" MXsw HiuMoL JJONNNIE WRLKCR  KE NOW WO VasbH_AW _hAUAtToL JOMNNIE WA_Kcr/  NOw"
+    },
+    {
+      "file_name": "0042a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Sw wille 90 iw wilie"
+    },
+    {
+      "file_name": "0044a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Try reserve johuhiel Inlted edhtion walker KTT 9119291 Isidedei - Ibsjiinut Jn9xl6w  nojxh9 Try reserve_ johUniel Inited walker edhtion KTT 9V7929 Igiaedei bsbmi nojxh9 '19xl6w"
+    },
+    {
+      "file_name": "0045a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Na 3m vhdq vonno bworb nu me party onnay chard NA 3mk Yddq vonno borb nl Yme party onnay chard"
+    },
+    {
+      "file_name": "0046a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "2lsinsb daniels jack 2lsinsi daniels jack"
+    },
+    {
+      "file_name": "0055a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Tyerklrn Grbd~dw Mybyhereren Mlt~Jw"
+    },
+    {
+      "file_name": "0057a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": ""
+    },
+    {
+      "file_name": "0059a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "xognl Joq polt check cognb Joq] pott check:"
+    },
+    {
+      "file_name": "0060a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ready fat ? Gei {55 CoOps euicion limited  prandy = discoung Jo} 49u z00. onins bofisoul Qatira wuozalh Lbb8 ( Gudus T57: # 40006"
+    },
+    {
+      "file_name": "0061a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Fe grab (pOrt UT af] Now d613 B woV Tog grab n CpB eser Now (pOrT Kare d613 Hutei woV Tog"
+    },
+    {
+      "file_name": "0063a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "fol   pOrt  nighulife [ 'party[ Get ready 1o} fiOq =  sliliniin (  Vhisq: J9o Vba91 ' for  hv  pOrt 'nighulife [ 'party[ Get ready 1o} W fi0q =  slilinlin ( bisq ` J9j Kb491 '"
+    },
+    {
+      "file_name": "0065a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ouinnet= Mcann 2R9rniie ainhess 2r9hcik )"
+    },
+    {
+      "file_name": "0066a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "0y Jom} celebrad readyfor smooth ro 'enb Aoms ' rage celebrati realyfor smoath 8o1 _ Yinob"
+    },
+    {
+      "file_name": "0067a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ab Try Special Ao @iT Ipijgqe_ ab otun Try Special do ldijgga @iT"
+    },
+    {
+      "file_name": "0068a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "\" 3 Fe 1 2 3 \" 1 3 3 F Ie E8 SeReen en"
+    },
+    {
+      "file_name": "0072a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Feody Laste Ih631 Je0 Rody Jaste 9r21)"
+    },
+    {
+      "file_name": "0075a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Clpelte Tehnalovalketsta etedfredowelnke bebeoqugy pybpestedebnivdleertasta etdfrlewelade beseqadgu"
+    },
+    {
+      "file_name": "0078a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "bacaRar nihtlife 9tiltdnnl al9636d bacaR : Ithtlife ~9636d 9tiltdpit"
+    },
+    {
+      "file_name": "0080a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "2 Syex phamnilan ! FoldyeN\" Chpligmiscp ex 3 Jy Qnanetgnl ! lteySNLF npacinst"
+    },
+    {
+      "file_name": "0081a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "brancr Papid braney Ronpid"
+    },
+    {
+      "file_name": "0082a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ToTTeNhaM; SuppoRT OUR LocaL TRadeRs Aewie Gattiznt Hale SC CG Newlon Village  Mbrlhgttot TaOgqU? B49b691 J6J0J nolwen TiiT43) sishEEd AUO nolwsh 'sesJJiV ToTTeNham Support LocaL TRaders nelen G~fticnt Newlon Hale Sp 8e OUR Village  et Iso9 Mbrlgtto TaOqqUZ BG9b691 J6J0J ulwen TeiT43 slsH Ei AUO nolwsh eesJliv"
+    },
+    {
+      "file_name": "0083a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Imied hardonnoy edilion Konnobois bsnmi nolbs Imted edlon] Chordonnoy Konnobrid pstmi aoib9"
+    },
+    {
+      "file_name": "0085a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": ""
+    },
+    {
+      "file_name": "0087a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "#rod 22im 9v9 00r* zobiuo- edovd  Don't Teeltai 26 miss evei # 8 8 frod 22im 9v9 Letnonco CX? 085a 3 navd e everFEEELEtnchai epIqn Dontt miss # 8 1"
+    },
+    {
+      "file_name": "0088a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "special smirnothnigeb-[te Try 88 Isipeqz S1e4-[Zeindloqwinz viT 0# special ~mirnefinio ExZ Try Isipeqz Eaizainn)cuin viT 032143"
+    },
+    {
+      "file_name": "0089a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Check out reserve rumr celebratiOn n01t6 d9l9 3179291 JUO Xagd) Check out resery 38 ebra On n01644919} 9294JUo Xjed)"
+    },
+    {
+      "file_name": "0091a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Kna fy Ojferbecardl vui Ibbroopdhshio futy Ojferbacerdl Ibospdhshilo Vid"
+    },
+    {
+      "file_name": "0093a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Geclnn[ Anlah Beeltalet nahndaad"
+    },
+    {
+      "file_name": "0094a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Dodtuisspreulujackhcadls SA MATe elkiEb Eeluaoiqeeijhod STA DodGuisspreulujackcaels elsiDb Eoiunksiqezim-hoq"
+    },
+    {
+      "file_name": "0096a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Gu JMVBIANOAOTOLE Mta Rea Ve mJ Jaobeudeled wod d61 SaUtlad , [dtorcycleumu N6 JvE | bum celebuation noW guabe UJ UJa ~CAREFU Gu nuERIIESiY muJ @ebteudele) wod d519 pudicucn gum celebuation  noW WJ gabe"
+    },
+    {
+      "file_name": "0098a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "6 @et L 'Teadu check bear 3 *3 ta xep \" Reed @tmeaU6r dhexk[ baar #pat bed *ep\""
+    },
+    {
+      "file_name": "0101a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ack doB3 PRICE xol eEm b Fblaa ack doBa PRICE Kooe eEmob 3N81"
+    },
+    {
+      "file_name": "0102a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "eleinpb Allbi pd Jo1 Ubpe1 1e3 Get ready for bar jallk daniels eleinpb Albl pd Jo1 Ubpe1 1e3 Bet ready for bar jallk daniels"
+    },
+    {
+      "file_name": "0105a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "3 01Z ser ~budw LEX XaJ 1921` wbud SLI ser Ybudw. 012 LEX SLO XdJi 192  wbud"
+    },
+    {
+      "file_name": "0108a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "cheratpremumsteldanasbiew weddeiib elmulenqtsei cherautpremlum stelldanabbrow weddeohoblelenulsiqiosa9i"
+    },
+    {
+      "file_name": "0110a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "7"
+    },
+    {
+      "file_name": "0113a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "MUJo; Cunjhg olta5i6\"26% \u20ac Jcc;i' Ge Tba Ram 2013 76-49lzer-rdonnay pUni_ ivo(9819+402n16, iTu3#li Jos 3f GtOS Mnda vbnnobis.33ubr & SJk Cuthe tallts 46968\u20acJai' rellgos ] Gonnay Gelieacy Autr Ram 2013 pUrt ~ivuotJ i.dgt400n; in#t Jos 30) Tne Euss GIOS Mda vbrnobiesyQubt 5"
+    },
+    {
+      "file_name": "0116a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Check OUT PREmA   zMadsnnay reserva AV832JA VAVA(UAH)\" SeAnJA9 TUO MJJHJ Check OUT PRErmhumharusnnay reserva AV882J8 vaVvauaF mAn389 TUO XJJH)"
+    },
+    {
+      "file_name": "0119a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Oremium uiceia"
+    },
+    {
+      "file_name": "0120a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "RU INTF olutiop Akerso 0q ITVI' Ui JC1OHA Ioitulo Spor R 'INTF olutior Akersoi 6 Imlu 0q2 ) ITVI MOC1OHA oitulo 2 Gabo Kad Dam)"
+    },
+    {
+      "file_name": "0121a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Tm Inited editlon Mu bstimll holtlbs Tum limited edition Mut bstimil hoitibs"
+    },
+    {
+      "file_name": "0122a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Get readl foreltrer;elneken Jeg nlexenleu  e1lo Vbss 0oj Get readN forerertelneken Jeg nexlenlle pe1g 1j Kbee1"
+    },
+    {
+      "file_name": "0124a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "naitiba batio Cettec=v Dr mited dition noitiba batio\" Uepa Vy  pr Vmpiled dition"
+    },
+    {
+      "file_name": "0130a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Try &Jlut edifen limited Kt Juley Retib9 bebimil Try Boolut edi; ei, limited KT Juicie erjb9 barimil"
+    },
+    {
+      "file_name": "0132a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Crt Cn Cied ceru Ke C 7e0d Ce"
+    },
+    {
+      "file_name": "0133a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "LEEZ DIlaS {8344, CL 32 AASE CAETCDZ L SZe DmaElSoum D 3 M 1nu6dEettom"
+    },
+    {
+      "file_name": "0136a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "smioft Douuime smiuoft Iounime"
+    },
+    {
+      "file_name": "0138a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Fed Jt3i"
+    },
+    {
+      "file_name": "0146a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Opab1o @no_ alewehubIteeqovee9110tv68911eo cundc Orange Zone Qerreadytorresenopartrahlawalkret S6rus OPAB1o @no_ 0eqen851 culjl Orange Zone Sreunoprtwruul"
+    },
+    {
+      "file_name": "0152a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Lne O CR Sa"
+    },
+    {
+      "file_name": "0153a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Iigne chal 90D4 J6d3 hnpZigne chal 30p4 Jerb"
+    },
+    {
+      "file_name": "0155a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ported bojiod ported bgjiod"
+    },
+    {
+      "file_name": "0156a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "1 are 0v719287 22fi Qoq_ 't giu reserve miss Don die 1 V7928a 2zF nod_ 8 \"t gdu reserv mss Don"
+    },
+    {
+      "file_name": "0158a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Check out brew\" limited edition merlot_ weid tuo Sedo ~tohem-noitibe_betimil Cheaktouf brew - Imte: eoltion-merlot sid 4ero ~tohemn-omileereeinl uoI"
+    },
+    {
+      "file_name": "0159a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Va9CQ Jeeljtaq Lr nuksq Tonperty pontmbs ern Menm ab\" eelmtnaq VL4  bar nksq Tonpety pontmbs erh Meunm"
+    },
+    {
+      "file_name": "0160a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "da he 50817 30717 gount Inera 0b or Ufuoa [s031 'Jnuo? Kasn ] d he Staf Igount inera or Jatos Vlaslars 'Jnuo? Karsn k"
+    },
+    {
+      "file_name": "0161a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "HIN UIN"
+    },
+    {
+      "file_name": "0163a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Lb40n 1bb 857aeneepttl 114 1 1 br40r516 A 8 5taeneepet 62114 1 1 \" W0 9"
+    },
+    {
+      "file_name": "0164a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Dontt miss barrum ce lebratio oilsido] 93 muisd 2zim Jnoa Don't miss barirum ce lebratio n oilside) 93 muTI6d 2zim Jnod"
+    },
+    {
+      "file_name": "0165a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "0 1g ORt Siela 0 81 IAp pllete 0 18 oRt Siella 0 8 IAp pleie"
+    },
+    {
+      "file_name": "0167a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "E C S"
+    },
+    {
+      "file_name": "0169a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Get ready for imported premium merlot naDaL newscom flavor JovBI} toligm muimsiq bstogmi ot vbss1 j93 Jpapn Mojewer Get ready for imported premium merlot flavor naDaL newscom Iovsl} folysm muimsiq bstogmii o} (b691 j93 Jpapn Moj.ewer"
+    },
+    {
+      "file_name": "0170a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "jby 7aste brewneE brew  @uj e2st = oiwoid WDid Tby\" TasteE brewineE brew @ij ets] = giwgrd word"
+    },
+    {
+      "file_name": "0172a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "\"298 Oerorpetybewo  8es\" baeau Doowd Ke4 r& 298 Ororreyybewo 8es L1 [e5r6rkl4639"
+    },
+    {
+      "file_name": "0175a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "3 4anenoleld Den204ve 3c heers LKezi I"
+    },
+    {
+      "file_name": "0176a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Mrler onjo enie) editic limit3y miss Don'7 Ieuamsimn 6 sonibs ~imif zeim F'rod mkcer editicn ohrie limit3 y miss Don'7 19EV Sinrno\"clj jibs. 6 Elimif zeim F'rod"
+    },
+    {
+      "file_name": "0178a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "port nygntlife etutncw hioq port ngntlife etultnkw hioq"
+    },
+    {
+      "file_name": "0182a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "MGERAR {OREIGR nma Juon Guin Rl @urB MENU VOR FLA Uanaaix M2i3ao? San= uimot 0 VUj (a m BavO WME BO AJ Anete TorEIGN FXTRE Himton Guinnc 61 drB MENU - VOB EA Haani M2i3ao? Laty? uimoir 6 FJ Bav  VVIUj WM HO AJ N"
+    },
+    {
+      "file_name": "0183a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Bd S dDeocrlllv 6a cec ocaoa  nbod Eo Men dnulordlew Ul ' COUJcMcllcatben"
+    },
+    {
+      "file_name": "0185a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": ""
+    },
+    {
+      "file_name": "0195a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Du6za IIle Callapragana adl Deza ttuaLle Callpranam"
+    },
+    {
+      "file_name": "0196a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "4m The So 0 63 Gld Wn 8n8268, 07r7 Ms 70zet Ooseo l Gaay nw 4as8v8 The Am bou 0t 63 Y Mn 8n826 0347 Ms Knet G01s 0  c nw e58n8"
+    },
+    {
+      "file_name": "0198a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "grab n\" Amenu 8tella ari7e8 (uedo Try Juz 91 Unam) a dep 8167n6 elleje epout) Wt grab-E\"'+ menu &tella ar78 (ueoo Try Ju? 914 vnem _ \" adelp Ein58 elleje Ipoul) Mt"
+    },
+    {
+      "file_name": "0199a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "noi for charnpagne grab rea Get 101 J9o 9ngoqmonp Non dovg 409y nol for hanpagne grab redu Get on 101 J90 9ngoqitnn dovg 409t"
+    },
+    {
+      "file_name": "0200a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Oh"
+    },
+    {
+      "file_name": "0203a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Trye Umited party edition merlot premium W bojiml e Vdeq hoitibe . Johen Muimenq Try limited paRty edition merlot premium V; batimil VJAeq noitibe. Joltem muimeiq"
+    },
+    {
+      "file_name": "0206a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "\". , remien Laaeiee oen heckout Mileian runoeinn 739n) S5twmuin91a Juo8J9ty"
+    },
+    {
+      "file_name": "0208a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "DOnTTMSSMPORT@ LACBrCHECK @EJURO9MZZMMT oq XaEKJSEON DONfTMSSMPORTE LaceRCHECK OEJRO9MZZMMT oq XOEJHDSEON"
+    },
+    {
+      "file_name": "0209a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": ""
+    },
+    {
+      "file_name": "0213a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "n$ E1tiS BRIL eXPLOITS bourb mooth 8n AZTl0 5xa21 HaE dhuod djoom [ n$ bourb mooth 8n duod djoom"
+    },
+    {
+      "file_name": "0218a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "be er party vtisq 19 9d be er party vJisq 19 9d"
+    },
+    {
+      "file_name": "0219a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "3-5023 premium $ moozh gihesmooth TrY 5503-L Tljoorr jrlig rFoori 2 pauJinsiq 75023 premiu 5 mooz gihe eoth TrY tiJoerfr n1g 0Fo OrTi 2 paimso Cso3--"
+    },
+    {
+      "file_name": "0220a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Typemiumimpolteddbsolut dulozdobobloqmimpibsng\u20acdl Ipemiuimpoteddbsdlut dulbedobosloqu mimgiguil"
+    },
+    {
+      "file_name": "0223a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "wodduBuIuupu( YCIOOJ OWT  2JQH? = Uuduutugabuow GOODY TWO = SHOES  woduguDuubu I(u YCOOJ OWT ' 21OH? = Qedurum mow Wy[ gab GOODY TwO : SHOES "
+    },
+    {
+      "file_name": "0226a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Dantu ZENSCER WIAEm=NQ4 YN E0n GREZi &"
+    },
+    {
+      "file_name": "0227a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Ies7S 1t IeZL"
+    },
+    {
+      "file_name": "0233a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "EL loni Tbnib Fiin Hen Feb F"
+    },
+    {
+      "file_name": "0236a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "90T? bvl h1o7 nigy STOPI Fort xgin vd. 90T? bvi lig h1o7 STOP Fort xgin vd."
+    },
+    {
+      "file_name": "0237a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Ttdste_ powsmiuoffba gdb odioudlewod @JZDJ( d013 Ttste= powsmiuofba gdb odiodilewod @IZDb@l d0w3s"
+    },
+    {
+      "file_name": "0238a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "1 miss +i on ited Don Tim skey whis edi brew i} im no bstf mi [ rod v9xz 22 irw fbs wsad 1 ti on ited Tim Don skey miss whis edi brew ii no bstf mf [ roq K9xz 22 frlw it fbs w9ad"
+    },
+    {
+      "file_name": "0239a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Get r3adyifordhvar szelb ois arz GiG dletatovelioi: vbeey 335 2io 'szella az Get r3adyi ois ifortlavor [i8 Gllsta novclloiivbae, J35 eio"
+    },
+    {
+      "file_name": "0245a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "@ Ryan Taylor Kaauila 3 Air lolvsT ri6vA @ @ Ryan Taylor Juila I Jl HolvsT r6vA @ 6U O olje"
+    },
+    {
+      "file_name": "0253a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "8 Ty flevor Imported - Tesenve tellaero  0 Kt Ioveh betoqmi ~ onges1 sellad J0bbe 8 Ty flavor imported_ Teserve tellaerto  0 Kt Ioveh} bobhogmi ~ 91192s1 sellad l0Jbe"
+    },
+    {
+      "file_name": "0255a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "R] port MPIGLIO MADONNA 7 DI CAMPIGLIO 030 HAOL@FS TRENTINO 03Z Ereral [Wadokha DI CAMpIgLio]  m1oq OIJai9n AMMOQAM, OIJOIIMA) I0 4 ohithjat  890Joah 88 163 7303nd OIJoIIMnL MAHHOnAh M port MPIGLIO MADONNA K DI CAMPIGLIO HAOLOFS TRENTINO Tieod EEz Wadokaa DI CAMPIcLio] m1oq 0IJai9m AMMOOAM, OIJOI9MA) Id 4 ohithjaT  890JOaH 623 O1JDI9MA)  MAHHOnan]"
+    },
+    {
+      "file_name": "0257a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Iy brewJack danlels event Jneve elelneb wbelwoidvij brewJack danlels event My Jneve elelneb xbelwordvl"
+    },
+    {
+      "file_name": "0260a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ni 3- XogdD juo jnsv9 Vf Ipq g in par ty Check out event_ 3 4ogdD Juo jnsvs Vf wpq ni - g in par ty ICheck out event_"
+    },
+    {
+      "file_name": "0261a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Try chetl Saoll Yaste yil haed lop: etabr Try Cia Yaste Ao Uil TeadQ etept"
+    },
+    {
+      "file_name": "0263a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "365  @b &D Jole 4 m E0 #ize _ AGln _20 T Rn Spedol Te 62= @E_ ~\u20acm Joc4 mi d    Uul.m 2@ 4844 n s33o"
+    },
+    {
+      "file_name": "0266a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Run for Rights iteers nk % 28 urormpa Try gna eisleiA vot nuft 21saf0 CameDja)4&e %In 8S OQd *T for Rights Iteers nt 2 Haz  mpa Run Try gna eisleiA sot nuft 215915 Cqm De) 47 ein 85 Mnd nT"
+    },
+    {
+      "file_name": "0270a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "DOnt port miss flavor Ynoa f1oq eeim JovsIt DOnt port miss flavor Tnoa f1oq eeim JovsI}"
+    },
+    {
+      "file_name": "0272a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "4 miss Don wipe bak 2ipn f'nod Oiv Jbd t Tiniss Don pe Lt eeip fnoq 8"
+    },
+    {
+      "file_name": "0273a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Sample Digital Display Wtelcome abe RICHNOND stoakland \"o buc Tel-e 914mg2 velqzia Istigid  QHOMHJIA db emobistnf bnelde0uz Lo Ee lorebud Sample Digital Display RICHMOND Wtfelcome abl soahland 07 buc Yel Bri 91462 velqzia letigid doMHJIA d L ds emo3latt bnilieou< 1o Fe dlorebud"
+    },
+    {
+      "file_name": "0275a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Dont mess celebreton port joqotodaboem Jd I33 Dontmts celebratkon Port fqotordeboeelm fta I]"
+    },
+    {
+      "file_name": "0276a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ra 6I0 Ora SIa"
+    },
+    {
+      "file_name": "0278a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "dufad n veady foR pR enilr Wnifed edifi o n Wger TeqhI noitte bstita 9qA0 ybra "
+    },
+    {
+      "file_name": "0279a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "6eUGidel? E iw w 8-elebjaftn 6o U Gidelsooitw w 8elebraton"
+    },
+    {
+      "file_name": "0280a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "J32 Vb6st noijiba bsltni] Jot Asli W Sinndoi GEt ready for liniited edition johnnie W tkeR J3d Vb69t noijibabalanil J01 Asl} W sinndloi GEt ready for liniited edition johnnie W tkeR"
+    },
+    {
+      "file_name": "0284a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "5 Don't MiSS Giiul-fesenvOhum discount_ ATmao MuT8115291 Mbiua Trim Jnod mndobzib 4e: Don' t misspemul-resenve bum discount 235ep MU1 9119291 Mbinegzzim J'nod ndojzib"
+    },
+    {
+      "file_name": "0285a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "bar port [ speclal out Checke Ied foq leloeqe - juo Xoerd bar port epeclal out Checke Ied joq leloeqe - juo Xoerd"
+    },
+    {
+      "file_name": "0288a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Tohnnie walker 9innidoi hesilpw Tohnnie walker 9inndoi Jesilpw"
+    },
+    {
+      "file_name": "0289a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "CHCDUISPEHARIND AAMLQDEhbDkD CHCKDSPETTA BMNDY YLIE [ @hdbbKA"
+    },
+    {
+      "file_name": "0292a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Jolinile Walker iodlsw 9intol Tanhe Walr Eew O1iet"
+    },
+    {
+      "file_name": "0294a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "SHLRIAIS daniebsatend 7t2{ Jnsuoel 29L.A 0H2 SHLRIAUS ptemium ddanieiscveng Vachc 7t2Me RWALA H? moeetlpbdbelmiqeehcqnl"
+    },
+    {
+      "file_name": "0296a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "20 61 0 Check out Iscoumt dtl suuooth 8 0 xetn Io- sitooel 09 Dtb doone E2 4 Check out Iscoumt Co dtl smooth K 0 0 seto jvo- Juooel  Dtb doomb"
+    },
+    {
+      "file_name": "0299a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "0052B~a d abolkedisccun nio3zib-uldzds labsoluediscoudt"
+    },
+    {
+      "file_name": "0304a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "melIOer hOFlen melOe byFlen"
+    },
+    {
+      "file_name": "0305a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "CheCk Out OFfer boCorc event tneve ooDcd `e+40 -uo XDero CneC c--ope CoCoc 6v/e - Tev6 8cjco 620-10 36_"
+    },
+    {
+      "file_name": "0307a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Check out offer johnnie ualker Assd) 19Xlpu sinniol zsto tuo Check out offer Johnnie ualker Aosd) 19lpu sinndol 1eito tuo"
+    },
+    {
+      "file_name": "0313a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Dontmisparypantywine Sakw(DA (eqe Iinod Dontmissparty partywine suwW (eq (eqezim  aod"
+    },
+    {
+      "file_name": "0315a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "R FLAYo Ei 16. ': M X 14 7:0 We 9 : R 322"
+    },
+    {
+      "file_name": "0316a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "LoME M3o-RUN Ihed MuafobM Ld M3ouEuul  07 # 4 uloeM"
+    },
+    {
+      "file_name": "0318a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "get FopREnitm cpecna"
+    },
+    {
+      "file_name": "0320a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "chedkoutsmoothadbnowtequla s9d) dlpejwendbiedioomejuo chedkoutsmoothgrdbuowtequlla sb9d) dfoomasuo dliupatwoddo1"
+    },
+    {
+      "file_name": "0323a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "port Imported botroqml froq port imported NIbIl bstyoqmi tioq"
+    },
+    {
+      "file_name": "0326a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ken nighilife; Lelilinpin nex ken nighilte} Relilir@in ne"
+    },
+    {
+      "file_name": "0332a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "heine miss Koniad 2in r heinel 2img"
+    },
+    {
+      "file_name": "0336a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": ""
+    },
+    {
+      "file_name": "0339a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Jrnoff #oal nirnoff Hocrumi"
+    },
+    {
+      "file_name": "0340a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "WHBOROWA 5er c313br4tion pudWET celebration \"AWOAOUHI Tn 19C noiteidslbo noitAIdE[82 [awbuq WUbuROwA  5er c313br4tion pudWET eJebration \"AWOAOUHN 192 [ dw Ibud hoiteidol: noitAid8[ 82"
+    },
+    {
+      "file_name": "0346a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Check ougr [ikvor smitno f,.E77-n @itioh ES\" W Jt= Ios Axn Juo Xogdj WWtzzln\" Dty% oitim? Ar Check quiz Dx dvor sminno 2,%57ane7 9kk I0 Nn Iuo Xogdj Sttr Aoqiim? Mr"
+    },
+    {
+      "file_name": "0348a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "[ L BAbA F CS B a; L CREC' DEALCMTTSB MSDNAAD BaMaVOMALII,0TN"
+    },
+    {
+      "file_name": "0349a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": ""
+    },
+    {
+      "file_name": "0350a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "dscountbucwelsertasta Ti @tadreelowbud _obelbviT % decountbuckekertaecte Ty etadreelowbud _obelbuT"
+    },
+    {
+      "file_name": "0354a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "chFECk Ibjerei 47 4a Sejerl tuo 4o3i3 Se (o ChECk OuFAfE-ibueey e Vqud Noaeo 365 (a"
+    },
+    {
+      "file_name": "0358a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "menu mss: DaInt port smooth Doom 21n Jol] fioq dtoome I SS Do't port smooth 0. Jyog nioq dtoome"
+    },
+    {
+      "file_name": "0360a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "esteLLA sLimited e ) edition artois E VOITIO] O3TiMi] e AJJta 2iOTSA STELLA slimited E  edition artois E VOITIO3OjfiMILZIOTHA AUIIs"
+    },
+    {
+      "file_name": "0363a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ITry resenve U port 25 919291 2 Joq v Tyy resenve L port 25 919291 2 Joq Vj"
+    },
+    {
+      "file_name": "0364a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "kh nnlawa Ikerta st e JrIf swel i khmbwa Ikerta s t drIr swelm @"
+    },
+    {
+      "file_name": "0365a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Chech noV[eseaveabeelut greb oube tosbern NbedbevieeSDCI d1 chech out: OV[eseRv@beelut grob fwo sbotn) {Uleedb evdees] von- 801"
+    },
+    {
+      "file_name": "0367a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Wimite owe Checkout Gadbi Jaci epinon panieLs Tast} 1n5 etimuwonese 7oe0 'TuOs nonIag 101d9h) (Etzet ejeinga Ow Grtad uimitg Jaci OuT  edinon Checkc Tast3 panieLs n6 Gtimije Iwon06  113e0 [ Tuo  nOIIa9  18j9h) (ETzbt {2Jeineo"
+    },
+    {
+      "file_name": "0369a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Don' bar brew Sutile\" Wen jpcI Don' Lar lrew istilc Werehibs"
+    },
+    {
+      "file_name": "0371a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "57T , 7777 075, 07TD"
+    },
+    {
+      "file_name": "0372a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "kaprtpid 51/S4qo33k9m me (G3QP}e lebrenan| laertidsls-(aw3ksm me l3OPEelebrenon"
+    },
+    {
+      "file_name": "0375a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "KSdci LEOLbed"
+    },
+    {
+      "file_name": "0384a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "fel 0 fel"
+    },
+    {
+      "file_name": "0385a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Jcnn Kcinb He Ldcan 9ujoly ndol Aeawhrt Jonn ucinbue Led0544 D9nyjndkinaol Nathr"
+    },
+    {
+      "file_name": "0388a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "doie @uT 4 Io 549 novpI}; IoD Tllo Vorouligrab rumtola (ou; Tavors doleio- > mo nuy 4 evol ~D cugiab Havorrumtola @a;"
+    },
+    {
+      "file_name": "0397a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ONE NO WAY ENTRY JmO YAW OV Yatw] ONE NO WAY ENTRY JmO YAW OV Yatv] 07"
+    },
+    {
+      "file_name": "0398a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "CuiNNBS UmMU QUINNBS| TMWE"
+    },
+    {
+      "file_name": "0402a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Cioi {C cnorconnoy oroon Oytonf Ov= co '0) J2 Vo 3 03, Vonncoion? Jcono 9ctY0 = c' co 3C cocro  co. 8'CI' 3y# - Ov 0 *0 } 02, 32 co~cC o~? {02 0 ~c:J ["
+    },
+    {
+      "file_name": "0407a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "8ed edr Oed Votndt9\" arrearfforbar 'candonney 3D LA+L Kly C8rr9 6e"
+    },
+    {
+      "file_name": "0409a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "807 Fuck HFRON \"Poss TRy Ofier @ xp bre @in HeRoN_ Feroh MoHzl Ia4 2 737 nellc0 110 UAT Tukie VA:HH Jotatp Fuck Poss TRy Oiier @ Xp bre @in HeRoN 9uayR2 Heroh Mo3z 34 2 nellcx IS10 aT Atk V10AHH Dtaip"
+    },
+    {
+      "file_name": "0410a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "te T pret Iiuix brew: 8 VIA 7Ipin/61q weld Akuont 1 T pre miin Erew 29 Vn 710in1q Weld"
+    },
+    {
+      "file_name": "0412a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Try brew Jeleier taste artois stella wsid vM Terelet gjep] eiohp plloja Jelelet 1 Taleler"
+    },
+    {
+      "file_name": "0413a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "CheckouBmenucmoothmerlotevens 31 12 | J0 9 3 4 6 5 1106 '04 Inev)tohemdtoon3unemju0dbeno } &t EL OL 0 JOII 8 Checkousmenucmoothmerloteven} J1 12 { 10 3 9 3 4 6 5 1106 '04 tnevatohemdtoonounemquodbedd } & EL 8 OL 8 0 JOII 4@"
+    },
+    {
+      "file_name": "0414a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Getbeady forevenBl premiumlhnnie walker VED51I9D dauimereinstand  sinni FeHlbve"
+    },
+    {
+      "file_name": "0416a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "epdl hager Fra hegut"
+    },
+    {
+      "file_name": "0417a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "CLEANand DRY_ \"ocfncY SERVICES C 0 Ue heck @lavvere 'cocktdle Ismooth YAG bms VAZIS 21J[v412 YJyannr- Juo sbed) tovl lbtbbo) doome CLEAN and DRY ~~rcfncy SERVICES Ut heck flavvere cocktdle Ismooth Y9Q bos VAZIS 21J[v9J2 YJKInnr\"- J0 sbed? tovl lbbbbo) dBoome"
+    },
+    {
+      "file_name": "0419a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "pir9q? pJ alpitrs ricz I2 Stept 225 4AE8eEE La Spezia Centrale lirNec smin/571l L 2ZC Taste Slsdsl pir9q? pJ alpitna ThUy T/ Timz 43 etept Zee fnpogele La Spezia Centrale IKIMU | (lirka smirgk 3 3 2i taste Sieount"
+    },
+    {
+      "file_name": "0421a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "poM Of KOin Trr nio elo Koq KT poMY Offe, Tr 9in niotelo Key KT"
+    },
+    {
+      "file_name": "0422a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Menu begiecial ~X UnO  Iblo ~ghod 7 T Nenu bereeeclal Tn Unoi Iblo #egleeeod 30 4e"
+    },
+    {
+      "file_name": "0423a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "11 12 10 2 E 6 Shan coct now grab  discount miss  Don't sr Fr Hilo} Or 2 S HAANZ 8 won d513 truojzib zzim froa 11 12 10 2 % co 6 shari now grab discount miss  Don't sr rr iao) Or S 3 HAAlZ won d513 triuojzib  zzim Troa"
+    },
+    {
+      "file_name": "0424a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "el s Ja d 3n specA danl  elo IAbeqz Indb Dpl el s Ja &  > specA deni el9 IAbeqz Oadb Dpl"
+    },
+    {
+      "file_name": "0425a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "sogns hoc q191& Jlo slosr3 check port e ~jer  ouit Check slogdo hoqIS21&Juo slosd) check port Mller out Check"
+    },
+    {
+      "file_name": "0427a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": ""
+    },
+    {
+      "file_name": "0430a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "@Ut dhedkc exploe deck lUm Dighdhfe[ fuo= sbbodb) Solqp9 Hosub MWi] s silkdlein @ut dhedkc explie deck dum [ighdifet juo = sbodb Solqp9 Aosdb MVi]= Silkdein"
+    },
+    {
+      "file_name": "0432a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Check out taste m of tto Otzpt Juo XbodD Check out taste of tto ptzpt Juo XoonD"
+    },
+    {
+      "file_name": "0435a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Jeo 0} vbei 199dnb} ome djc}mz Get ready for smaGnbeer smgoth Jeo 01 Vb T99dm} umie dtchme Get dv for smoGnbeer smdoth"
+    },
+    {
+      "file_name": "0438a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Genteadyeor prellaumtina eniwoninendLotr08914e5) Getteadi orprennjumwine eunwontinang totybbet4e))"
+    },
+    {
+      "file_name": "0440a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Jickoetehedlole e dholfpaey Ya toailie tio 686101 g Eidaittcelole (idoliteay 7sa togilaa 5xap"
+    },
+    {
+      "file_name": "0443a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "BUB CHA FENNU 16g VpleS &UT [: Mi MAJ BUB CHA NU Ings &UT UM MAHJ"
+    },
+    {
+      "file_name": "0445a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "ohnnia walker  brew elnadel iodlew wod ohnnia walker brew einadel wedlew woxd"
+    },
+    {
+      "file_name": "0447a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "FOR LEAL FCpEE CHEC HAVQRI CHECK WNE PARI7 907 ZAa IA TO DE BTAH Da EMM VaAJ HiiThmte FOR LeAs FpEEE CHC EAVT CHECKI Wnd PARI IT07Tuih AK 9O7 B43 EI E DEHO Qaad"
+    },
+    {
+      "file_name": "0451a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "b stoq mi e 9NN\" Ooan doxg VT Try Tejaay Mersim porte d grab b st1oq mire 9NNAUOoje do1g ViT Try Ieja d_aegim porte d grab"
+    },
+    {
+      "file_name": "0463a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Dondei s Rarty nigh tlife merloil 4IA130_ 9tilt dpin Vt1ad 2auneMod Jelsm DorZts Rarty nigh tlife merloty Lajao 9tilt dpin Vt1sd 2an Whod Jolism"
+    },
+    {
+      "file_name": "0464a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "crcs 2 c-ececkjon"
+    },
+    {
+      "file_name": "0465a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "eventjack dankebevent Twy\" Josvo ebotacb doctso m centieckdnkbevent Ty\" fus1a ebetacb Doettuslo M"
+    },
+    {
+      "file_name": "0466a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "johnnie walk3 Sinndoi Alew johnnie walk3 Sinndoi  Alew"
+    },
+    {
+      "file_name": "0467a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "1DX UT46d 80e L80.HIL Rerraze KGY bo T5 MH:UZ 95E1/95 6d 10x 9 S0.HIL eltize KGY bo TU MH:O {95Ein3 C"
+    },
+    {
+      "file_name": "0468a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Tited diton OU TRIBUTEA TAPOURITEST $ Iendstand Mtim bucwveicer diccaun: Aeed PW r7e varis nanipa Tuojzib Deae 436 BTUAIAT {123414j89314t bnejebnei Wq bua 4aa Tciltni cition 7ct TRIBUTEA \"ARoukiest Iendstand Fns] Wntana PW bucveizer diccaun: 6n3 wbud narzib 33 ^ ~o- BTUAIAT 123w4ru89rhht bnejebngl wq 997i3' Inojcib 3777 Wenttti"
+    },
+    {
+      "file_name": "0470a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "CHECK[ DUdE DISTUM @REMIME BMRNOFH MDHHa ma[ WUmzid MuaE EJOWl CHECKDuI IDISLLUNE [REMIUMEMIRNOEd IMEHD Ima[ WUZE MUMME EJOwHMa"
+    },
+    {
+      "file_name": "0471a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Wnlitya H5JiJ792 Srve Keciue Speci LUNgeR Ik162 85J JiJ]9e Ya Srys HecMie SpEciaL Uuger"
+    },
+    {
+      "file_name": "0472a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Metropolitan Transit System K DOW OHN {discount pore oltewparYE oue checke rrigteye tieriG-T rstilogotaM 50 HhOT snpogedb (eeqpelio )Ivo= saedo Metropolitan Transit System K} DO\" TN N {discoun} poito olteuparYE ouc ~Checko rrigtav? tieristT rstilogotsM Mhum 0q tpogei boe ((eeqpelio Ivox sbedo"
+    },
+    {
+      "file_name": "0473a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "wiRRACCHANALIA Ct U TJ AIJAMAHQHiw V WIRACCHANALIA Ct U TJ AIAMAQQAw W"
+    },
+    {
+      "file_name": "0477a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "port lim] Tledt Abo J1q TTail noi port Iim 17, Lediion Jw q Aactoil Toisbo"
+    },
+    {
+      "file_name": "0482a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "600 St 5 12t Ave S @etreadyfori gh Lane edltien liuitede polity Je 0 2 9VA #ST lnpiubg1lvb5sn365 008 906] Qotiibs bsiqilc 600 St 5 12t Ave S @atreadyfori Lane. edltien 'gliultedc palty 1008 92 , 91613 2 9VA \"SI Ge J1o 1bp91d5 Golibst baflc Vtq"
+    },
+    {
+      "file_name": "0485a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "CH-IECK OUT EXPLORE WI-IISKEY X331-S TuO BAOJIXEI Kbleil-W AHIECK OUT EEPLORE WI-IISKEY Xi331-I3 TuO BAOJ9XEi Kbleihw"
+    },
+    {
+      "file_name": "0486a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Iry ienu bbeerparzy VTisqeed uunem Vil Iiay mmenu bbeer parzy VTed;eed Uunenn-Vll"
+    },
+    {
+      "file_name": "0489a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Aiaeq2 0-i0 jon.Xopii5ul TAO_\u20acao Knen spece krajicek net '063 047 Gi 0 Ceone 202q26 H jon.Xooii5u TAO_Cao KNe spec krajicek net '063 047 Kr("
+    },
+    {
+      "file_name": "0490a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Cererdeeer %lrter Reter 1erd CERerTdere #lets Ketr JLor"
+    },
+    {
+      "file_name": "0497a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "haidon iobis Oh INN ob="
+    },
+    {
+      "file_name": "3001a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "804063 ule T} 2806nB srm O 8pd0262| ulle To} 6410k? Srm f"
+    },
+    {
+      "file_name": "3009a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "read fol htl Ltdnio 51 b691 read forpight1 Ltdbio  b691"
+    },
+    {
+      "file_name": "3012a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "CEaRLnd i CdCCda Cciatioto COELCAda"
+    },
+    {
+      "file_name": "3015a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "flavdr lerlot ) Geafigaly ( smooth ovol Jolysl Lasiio & JoQr flavor lerlot , Benutiialy = smooth ovoR Jolysl Kieun9 \u20ac? sjoq"
+    },
+    {
+      "file_name": "3016a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "explore jack] Tiy - menu Janiel eelebralian Hoct e vII IOOHI - STolqzo 43im5 La & Ildelae jack] Try : menu explore Juiels elebral ian Host etolqe vIT] JOOH Eloimg Ea & laldolee"
+    },
+    {
+      "file_name": "3020a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Fwg clrdar Sb) Ginge Garrd4a 0 Dve Abr )"
+    },
+    {
+      "file_name": "3023a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "@ec ou [aponadmekrbar Sd edxtembenonnpuo @eek ouL poonedmekb JD dstemtenorr Wuo"
+    },
+    {
+      "file_name": "3025a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "UCi ukaMinew Cen uLLr10d/ OICO ukEVina CSMuc RI11"
+    },
+    {
+      "file_name": "3026a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Donizmissdsenvel jeiilinpineveegieelmfuod 09 lite lifepoc Dontmiss[ Ifioqeiilliglneveealeeimfiod"
+    },
+    {
+      "file_name": "3028a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "menujohnnie miss walker Dontt 9inndoi- unsm- 2zim - 19Xlew #noq menu johnnie miss walker DDon't 9inndoi ! unsm 22im 19xl6w +noq"
+    },
+    {
+      "file_name": "3029a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Ca [| ANJLA Tiollict Mlidct Uusdu sled Fale   bicss Gholua CChou TMAULAAML TLuitt hkro bsle U4iel Jiull) Eom IbilJ LALALAcaa mollict Mlidct J sledl Kale Alics CChou WADCAADLL_ IptlS? TiLuMt I LJ bsle ailnt \"pin Jiull) Tiliomt \""
+    },
+    {
+      "file_name": "3038a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "TRy imported check stelia ArTOis importzd FRI betioqii 2iOTIA BI[ste Hogrlo batioqmii vAT TRy imported check stelia ArTOis import3d 0 betiogrii 2iOTIA BIlste Hogrlo batiogmii vAT"
+    },
+    {
+      "file_name": "3041a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "laged 1930/ laged bo20/"
+    },
+    {
+      "file_name": "3042a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "rock/Ail nalua lik Ooo Oa uen TockyAil Aa So lik Sl en"
+    },
+    {
+      "file_name": "3044a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Get ready Tot celabration um check Vb6o1 je D Xooro mnx iJeidzioo Get-ready Tovcelbration check VOL 891-195 Xoodo mNI IJoidz'90"
+    },
+    {
+      "file_name": "3051a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "~rchak Aooz; \"g Trek 3 Hotn; \"e"
+    },
+    {
+      "file_name": "3052a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Fcs EMRCke 0343ets Aet"
+    },
+    {
+      "file_name": "3053a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "hampazn 036e ` Dof"
+    },
+    {
+      "file_name": "3056a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Tum flave J2t= Jovot tle; Afek TUiTT VO YOvOI"
+    },
+    {
+      "file_name": "3058a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": ""
+    },
+    {
+      "file_name": "3060a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "nav SOUTHWES Dc Sea eis{ ardc S Aiae  ZIWHIUO? Knod nea SOUTHWES Do 8 Wexebrdhc ZIWHIUO? od , A ^"
+    },
+    {
+      "file_name": "3062a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "nerio Oh1sn"
+    },
+    {
+      "file_name": "3063a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "InerLo: high7 11fe  discount Miss DOntt zeiM hsfistE f Frpin srvojzib fod discount Miss DOntt ziM rnod snuojzib"
+    },
+    {
+      "file_name": "3065a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "exlore checkJack danlels Iy elineb sbelsbedb @olqo (Ut exxlore checkjack danlels Iy eeineb sbelsbelb o1olq9 @"
+    },
+    {
+      "file_name": "3075a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": ""
+    },
+    {
+      "file_name": "3079a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "3 Td Don' OFfER Smodth rardi 4m 'Ja 'VOO 83770 IuHAS 3 Ia Kar Don' offer Smodth \"ardi 3m HL Flert 'VOQ 83770 OoM IuHA"
+    },
+    {
+      "file_name": "3085a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "'4ldnazie 6i, DSNFIe uldr-07ie; 557R @_N"
+    },
+    {
+      "file_name": "3086a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Rnjnk? Imitec egmton Smocth chnnie wCke 8emtCc 9xo scccoctoome Ciotce ceticci"
+    },
+    {
+      "file_name": "3087a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "oh Dont  miss special C fnod &m  bebaq 01 Dontt mis spectl faod 8m bha:"
+    },
+    {
+      "file_name": "3091a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "pport , hoq port n1oq"
+    },
+    {
+      "file_name": "3092a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "'check dosdo S8low jwalker check Xosro isllow;"
+    },
+    {
+      "file_name": "3093a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "C Try Heck smoo Port Th R3senve 9 YAT Jij9h oomz tnoq HT 9vaszea C Try Heck smoo PORT Th R3serve 9 YST Yij9h oomz Tnoq HT 9vaszea"
+    },
+    {
+      "file_name": "3097a.jpg",
+      "actual": "alcohol",
+      "prediction": "non_alcohol",
+      "matches": [],
+      "ocr_text": "Q T Daed"
+    }
+  ]
+}

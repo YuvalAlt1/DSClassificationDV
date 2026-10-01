@@ -1,0 +1,5510 @@
+{
+  "splits": {
+    "train": [
+      {
+        "relative_path": "alcohol/0003a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-2"
+      },
+      {
+        "relative_path": "alcohol/0004a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-3"
+      },
+      {
+        "relative_path": "alcohol/0005a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-4"
+      },
+      {
+        "relative_path": "alcohol/0009a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-8"
+      },
+      {
+        "relative_path": "alcohol/0010a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-9"
+      },
+      {
+        "relative_path": "alcohol/0011a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-10"
+      },
+      {
+        "relative_path": "alcohol/0012a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-11"
+      },
+      {
+        "relative_path": "alcohol/0013a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-12"
+      },
+      {
+        "relative_path": "alcohol/0015a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-13"
+      },
+      {
+        "relative_path": "alcohol/0017a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-15"
+      },
+      {
+        "relative_path": "alcohol/0018a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-16"
+      },
+      {
+        "relative_path": "alcohol/0019a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-17"
+      },
+      {
+        "relative_path": "alcohol/0022a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-20"
+      },
+      {
+        "relative_path": "alcohol/0023a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-21"
+      },
+      {
+        "relative_path": "alcohol/0026a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-24"
+      },
+      {
+        "relative_path": "alcohol/0027a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-25"
+      },
+      {
+        "relative_path": "alcohol/0028a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-26"
+      },
+      {
+        "relative_path": "alcohol/0031a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-29"
+      },
+      {
+        "relative_path": "alcohol/0032a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-30"
+      },
+      {
+        "relative_path": "alcohol/0036a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-34"
+      },
+      {
+        "relative_path": "alcohol/0037a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-35"
+      },
+      {
+        "relative_path": "alcohol/0039a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-36"
+      },
+      {
+        "relative_path": "alcohol/0041a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-38"
+      },
+      {
+        "relative_path": "alcohol/0042a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-39"
+      },
+      {
+        "relative_path": "alcohol/0043a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-40"
+      },
+      {
+        "relative_path": "alcohol/0045a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-42"
+      },
+      {
+        "relative_path": "alcohol/0046a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-43"
+      },
+      {
+        "relative_path": "alcohol/0047a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-44"
+      },
+      {
+        "relative_path": "alcohol/0052a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-48"
+      },
+      {
+        "relative_path": "alcohol/0054a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-49"
+      },
+      {
+        "relative_path": "alcohol/0056a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-51"
+      },
+      {
+        "relative_path": "alcohol/0057a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-52"
+      },
+      {
+        "relative_path": "alcohol/0058a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-53"
+      },
+      {
+        "relative_path": "alcohol/0062a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-57"
+      },
+      {
+        "relative_path": "alcohol/0063a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-58"
+      },
+      {
+        "relative_path": "alcohol/0065a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-60"
+      },
+      {
+        "relative_path": "alcohol/0066a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-61"
+      },
+      {
+        "relative_path": "alcohol/0067a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-62"
+      },
+      {
+        "relative_path": "alcohol/0072a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-66"
+      },
+      {
+        "relative_path": "alcohol/0073a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-67"
+      },
+      {
+        "relative_path": "alcohol/0077a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-70"
+      },
+      {
+        "relative_path": "alcohol/0078a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-71"
+      },
+      {
+        "relative_path": "alcohol/0080a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-73"
+      },
+      {
+        "relative_path": "alcohol/0081a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-74"
+      },
+      {
+        "relative_path": "alcohol/0082a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-75"
+      },
+      {
+        "relative_path": "alcohol/0083a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-76"
+      },
+      {
+        "relative_path": "alcohol/0088a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-80"
+      },
+      {
+        "relative_path": "alcohol/0093a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-84"
+      },
+      {
+        "relative_path": "alcohol/0094a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-85"
+      },
+      {
+        "relative_path": "alcohol/0096a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-87"
+      },
+      {
+        "relative_path": "alcohol/0097a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-88"
+      },
+      {
+        "relative_path": "alcohol/0100a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-91"
+      },
+      {
+        "relative_path": "alcohol/0101a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-92"
+      },
+      {
+        "relative_path": "alcohol/0102a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-93"
+      },
+      {
+        "relative_path": "alcohol/0103a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-94"
+      },
+      {
+        "relative_path": "alcohol/0107a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-98"
+      },
+      {
+        "relative_path": "alcohol/0108a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-99"
+      },
+      {
+        "relative_path": "alcohol/0109a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-100"
+      },
+      {
+        "relative_path": "alcohol/0110a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-101"
+      },
+      {
+        "relative_path": "alcohol/0113a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-103"
+      },
+      {
+        "relative_path": "alcohol/0114a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-104"
+      },
+      {
+        "relative_path": "alcohol/0115a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-105"
+      },
+      {
+        "relative_path": "alcohol/0116a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-106"
+      },
+      {
+        "relative_path": "alcohol/0120a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-110"
+      },
+      {
+        "relative_path": "alcohol/0121a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-111"
+      },
+      {
+        "relative_path": "alcohol/0124a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-114"
+      },
+      {
+        "relative_path": "alcohol/0125a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-115"
+      },
+      {
+        "relative_path": "alcohol/0128a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-118"
+      },
+      {
+        "relative_path": "alcohol/0129a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-119"
+      },
+      {
+        "relative_path": "alcohol/0130a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-120"
+      },
+      {
+        "relative_path": "alcohol/0134a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-123"
+      },
+      {
+        "relative_path": "alcohol/0135a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-124"
+      },
+      {
+        "relative_path": "alcohol/0138a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-127"
+      },
+      {
+        "relative_path": "alcohol/0139a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-128"
+      },
+      {
+        "relative_path": "alcohol/0140a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-129"
+      },
+      {
+        "relative_path": "alcohol/0142a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-130"
+      },
+      {
+        "relative_path": "alcohol/0145a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-133"
+      },
+      {
+        "relative_path": "alcohol/0147a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-135"
+      },
+      {
+        "relative_path": "alcohol/0148a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-136"
+      },
+      {
+        "relative_path": "alcohol/0150a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-138"
+      },
+      {
+        "relative_path": "alcohol/0152a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-140"
+      },
+      {
+        "relative_path": "alcohol/0153a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-141"
+      },
+      {
+        "relative_path": "alcohol/0154a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-142"
+      },
+      {
+        "relative_path": "alcohol/0157a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-145"
+      },
+      {
+        "relative_path": "alcohol/0158a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-146"
+      },
+      {
+        "relative_path": "alcohol/0159a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-147"
+      },
+      {
+        "relative_path": "alcohol/0161a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-149"
+      },
+      {
+        "relative_path": "alcohol/0163a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-151"
+      },
+      {
+        "relative_path": "alcohol/0166a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-154"
+      },
+      {
+        "relative_path": "alcohol/0167a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-155"
+      },
+      {
+        "relative_path": "alcohol/0168a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-156"
+      },
+      {
+        "relative_path": "alcohol/0170a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-158"
+      },
+      {
+        "relative_path": "alcohol/0172a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-160"
+      },
+      {
+        "relative_path": "alcohol/0174a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-162"
+      },
+      {
+        "relative_path": "alcohol/0176a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-164"
+      },
+      {
+        "relative_path": "alcohol/0177a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-165"
+      },
+      {
+        "relative_path": "alcohol/0178a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-166"
+      },
+      {
+        "relative_path": "alcohol/0180a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-168"
+      },
+      {
+        "relative_path": "alcohol/0183a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-171"
+      },
+      {
+        "relative_path": "alcohol/0184a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-172"
+      },
+      {
+        "relative_path": "alcohol/0185a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-173"
+      },
+      {
+        "relative_path": "alcohol/0189a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-176"
+      },
+      {
+        "relative_path": "alcohol/0191a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-178"
+      },
+      {
+        "relative_path": "alcohol/0192a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-179"
+      },
+      {
+        "relative_path": "alcohol/0194a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-181"
+      },
+      {
+        "relative_path": "alcohol/0195a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-182"
+      },
+      {
+        "relative_path": "alcohol/0196a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-183"
+      },
+      {
+        "relative_path": "alcohol/0199a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-186"
+      },
+      {
+        "relative_path": "alcohol/0200a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-187"
+      },
+      {
+        "relative_path": "alcohol/0201a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-188"
+      },
+      {
+        "relative_path": "alcohol/0203a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-190"
+      },
+      {
+        "relative_path": "alcohol/0204a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-191"
+      },
+      {
+        "relative_path": "alcohol/0205a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-192"
+      },
+      {
+        "relative_path": "alcohol/0206a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-193"
+      },
+      {
+        "relative_path": "alcohol/0209a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-196"
+      },
+      {
+        "relative_path": "alcohol/0210a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-197"
+      },
+      {
+        "relative_path": "alcohol/0215a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-200"
+      },
+      {
+        "relative_path": "alcohol/0217a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-202"
+      },
+      {
+        "relative_path": "alcohol/0219a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-204"
+      },
+      {
+        "relative_path": "alcohol/0220a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-205"
+      },
+      {
+        "relative_path": "alcohol/0222a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-207"
+      },
+      {
+        "relative_path": "alcohol/0226a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-209"
+      },
+      {
+        "relative_path": "alcohol/0230a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-212"
+      },
+      {
+        "relative_path": "alcohol/0231a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-213"
+      },
+      {
+        "relative_path": "alcohol/0232a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-214"
+      },
+      {
+        "relative_path": "alcohol/0235a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-217"
+      },
+      {
+        "relative_path": "alcohol/0236a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-218"
+      },
+      {
+        "relative_path": "alcohol/0237a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-219"
+      },
+      {
+        "relative_path": "alcohol/0239a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-221"
+      },
+      {
+        "relative_path": "alcohol/0240a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-222"
+      },
+      {
+        "relative_path": "alcohol/0241a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-223"
+      },
+      {
+        "relative_path": "alcohol/0243a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-225"
+      },
+      {
+        "relative_path": "alcohol/0245a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-227"
+      },
+      {
+        "relative_path": "alcohol/0246a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-228"
+      },
+      {
+        "relative_path": "alcohol/0248a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-230"
+      },
+      {
+        "relative_path": "alcohol/0249a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-231"
+      },
+      {
+        "relative_path": "alcohol/0250a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-232"
+      },
+      {
+        "relative_path": "alcohol/0253a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-235"
+      },
+      {
+        "relative_path": "alcohol/0254a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-236"
+      },
+      {
+        "relative_path": "alcohol/0255a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-237"
+      },
+      {
+        "relative_path": "alcohol/0259a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-240"
+      },
+      {
+        "relative_path": "alcohol/0260a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-241"
+      },
+      {
+        "relative_path": "alcohol/0261a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-242"
+      },
+      {
+        "relative_path": "alcohol/0264a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-244"
+      },
+      {
+        "relative_path": "alcohol/0266a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-246"
+      },
+      {
+        "relative_path": "alcohol/0268a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-248"
+      },
+      {
+        "relative_path": "alcohol/0270a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-250"
+      },
+      {
+        "relative_path": "alcohol/0272a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-252"
+      },
+      {
+        "relative_path": "alcohol/0273a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-253"
+      },
+      {
+        "relative_path": "alcohol/0275a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-255"
+      },
+      {
+        "relative_path": "alcohol/0277a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-257"
+      },
+      {
+        "relative_path": "alcohol/0279a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-259"
+      },
+      {
+        "relative_path": "alcohol/0280a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-260"
+      },
+      {
+        "relative_path": "alcohol/0283a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-263"
+      },
+      {
+        "relative_path": "alcohol/0284a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-264"
+      },
+      {
+        "relative_path": "alcohol/0287a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-267"
+      },
+      {
+        "relative_path": "alcohol/0288a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-268"
+      },
+      {
+        "relative_path": "alcohol/0289a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-269"
+      },
+      {
+        "relative_path": "alcohol/0290a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-270"
+      },
+      {
+        "relative_path": "alcohol/0292a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-272"
+      },
+      {
+        "relative_path": "alcohol/0293a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-273"
+      },
+      {
+        "relative_path": "alcohol/0296a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-276"
+      },
+      {
+        "relative_path": "alcohol/0297a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-277"
+      },
+      {
+        "relative_path": "alcohol/0299a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-278"
+      },
+      {
+        "relative_path": "alcohol/0301a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-280"
+      },
+      {
+        "relative_path": "alcohol/0302a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-281"
+      },
+      {
+        "relative_path": "alcohol/0303a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-282"
+      },
+      {
+        "relative_path": "alcohol/0304a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-283"
+      },
+      {
+        "relative_path": "alcohol/0306a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-285"
+      },
+      {
+        "relative_path": "alcohol/0308a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-287"
+      },
+      {
+        "relative_path": "alcohol/0311a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-290"
+      },
+      {
+        "relative_path": "alcohol/0312a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-291"
+      },
+      {
+        "relative_path": "alcohol/0314a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-293"
+      },
+      {
+        "relative_path": "alcohol/0315a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-294"
+      },
+      {
+        "relative_path": "alcohol/0317a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-296"
+      },
+      {
+        "relative_path": "alcohol/0320a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-299"
+      },
+      {
+        "relative_path": "alcohol/0323a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-302"
+      },
+      {
+        "relative_path": "alcohol/0324a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-303"
+      },
+      {
+        "relative_path": "alcohol/0326a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-304"
+      },
+      {
+        "relative_path": "alcohol/0328a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-306"
+      },
+      {
+        "relative_path": "alcohol/0330a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-308"
+      },
+      {
+        "relative_path": "alcohol/0331a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-309"
+      },
+      {
+        "relative_path": "alcohol/0332a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-310"
+      },
+      {
+        "relative_path": "alcohol/0335a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-312"
+      },
+      {
+        "relative_path": "alcohol/0336a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-313"
+      },
+      {
+        "relative_path": "alcohol/0338a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-315"
+      },
+      {
+        "relative_path": "alcohol/0340a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-317"
+      },
+      {
+        "relative_path": "alcohol/0341a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-318"
+      },
+      {
+        "relative_path": "alcohol/0342a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-319"
+      },
+      {
+        "relative_path": "alcohol/0343a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-320"
+      },
+      {
+        "relative_path": "alcohol/0345a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-322"
+      },
+      {
+        "relative_path": "alcohol/0347a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-324"
+      },
+      {
+        "relative_path": "alcohol/0349a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-326"
+      },
+      {
+        "relative_path": "alcohol/0350a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-327"
+      },
+      {
+        "relative_path": "alcohol/0353a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-329"
+      },
+      {
+        "relative_path": "alcohol/0354a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-330"
+      },
+      {
+        "relative_path": "alcohol/0355a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-331"
+      },
+      {
+        "relative_path": "alcohol/0357a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-333"
+      },
+      {
+        "relative_path": "alcohol/0358a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-334"
+      },
+      {
+        "relative_path": "alcohol/0360a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-336"
+      },
+      {
+        "relative_path": "alcohol/0362a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-338"
+      },
+      {
+        "relative_path": "alcohol/0364a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-340"
+      },
+      {
+        "relative_path": "alcohol/0366a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-342"
+      },
+      {
+        "relative_path": "alcohol/0368a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-344"
+      },
+      {
+        "relative_path": "alcohol/0369a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-345"
+      },
+      {
+        "relative_path": "alcohol/0370a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-346"
+      },
+      {
+        "relative_path": "alcohol/0372a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-348"
+      },
+      {
+        "relative_path": "alcohol/0376a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-352"
+      },
+      {
+        "relative_path": "alcohol/0378a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-353"
+      },
+      {
+        "relative_path": "alcohol/0380a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-354"
+      },
+      {
+        "relative_path": "alcohol/0382a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-356"
+      },
+      {
+        "relative_path": "alcohol/0384a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-358"
+      },
+      {
+        "relative_path": "alcohol/0385a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-359"
+      },
+      {
+        "relative_path": "alcohol/0388a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-362"
+      },
+      {
+        "relative_path": "alcohol/0389a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-363"
+      },
+      {
+        "relative_path": "alcohol/0391a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-365"
+      },
+      {
+        "relative_path": "alcohol/0394a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-367"
+      },
+      {
+        "relative_path": "alcohol/0395a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-368"
+      },
+      {
+        "relative_path": "alcohol/0397a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-370"
+      },
+      {
+        "relative_path": "alcohol/0398a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-371"
+      },
+      {
+        "relative_path": "alcohol/0399a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-372"
+      },
+      {
+        "relative_path": "alcohol/0403a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-375"
+      },
+      {
+        "relative_path": "alcohol/0404a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-376"
+      },
+      {
+        "relative_path": "alcohol/0405a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-377"
+      },
+      {
+        "relative_path": "alcohol/0406a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-378"
+      },
+      {
+        "relative_path": "alcohol/0410a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-381"
+      },
+      {
+        "relative_path": "alcohol/0411a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-382"
+      },
+      {
+        "relative_path": "alcohol/0414a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-385"
+      },
+      {
+        "relative_path": "alcohol/0415a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-386"
+      },
+      {
+        "relative_path": "alcohol/0418a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-389"
+      },
+      {
+        "relative_path": "alcohol/0419a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-390"
+      },
+      {
+        "relative_path": "alcohol/0422a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-393"
+      },
+      {
+        "relative_path": "alcohol/0423a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-394"
+      },
+      {
+        "relative_path": "alcohol/0424a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-395"
+      },
+      {
+        "relative_path": "alcohol/0425a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-396"
+      },
+      {
+        "relative_path": "alcohol/0427a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-397"
+      },
+      {
+        "relative_path": "alcohol/0433a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-402"
+      },
+      {
+        "relative_path": "alcohol/0434a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-403"
+      },
+      {
+        "relative_path": "alcohol/0437a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-406"
+      },
+      {
+        "relative_path": "alcohol/0438a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-407"
+      },
+      {
+        "relative_path": "alcohol/0440a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-408"
+      },
+      {
+        "relative_path": "alcohol/0443a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-410"
+      },
+      {
+        "relative_path": "alcohol/0445a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-411"
+      },
+      {
+        "relative_path": "alcohol/0446a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-412"
+      },
+      {
+        "relative_path": "alcohol/0447a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-413"
+      },
+      {
+        "relative_path": "alcohol/0452a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-416"
+      },
+      {
+        "relative_path": "alcohol/0453a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-417"
+      },
+      {
+        "relative_path": "alcohol/0454a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-418"
+      },
+      {
+        "relative_path": "alcohol/0457a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-421"
+      },
+      {
+        "relative_path": "alcohol/0461a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-424"
+      },
+      {
+        "relative_path": "alcohol/0463a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-425"
+      },
+      {
+        "relative_path": "alcohol/0464a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-426"
+      },
+      {
+        "relative_path": "alcohol/0465a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-427"
+      },
+      {
+        "relative_path": "alcohol/0468a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-430"
+      },
+      {
+        "relative_path": "alcohol/0470a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-432"
+      },
+      {
+        "relative_path": "alcohol/0472a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-434"
+      },
+      {
+        "relative_path": "alcohol/0473a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-435"
+      },
+      {
+        "relative_path": "alcohol/0474a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-436"
+      },
+      {
+        "relative_path": "alcohol/0478a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-439"
+      },
+      {
+        "relative_path": "alcohol/0480a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-440"
+      },
+      {
+        "relative_path": "alcohol/0483a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-443"
+      },
+      {
+        "relative_path": "alcohol/0484a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-444"
+      },
+      {
+        "relative_path": "alcohol/0486a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-446"
+      },
+      {
+        "relative_path": "alcohol/0488a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-448"
+      },
+      {
+        "relative_path": "alcohol/0489a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-449"
+      },
+      {
+        "relative_path": "alcohol/0490a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-450"
+      },
+      {
+        "relative_path": "alcohol/0492a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-452"
+      },
+      {
+        "relative_path": "alcohol/0493a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-453"
+      },
+      {
+        "relative_path": "alcohol/0496a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-455"
+      },
+      {
+        "relative_path": "alcohol/0498a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-457"
+      },
+      {
+        "relative_path": "alcohol/0499a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-458"
+      },
+      {
+        "relative_path": "alcohol/3001a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-460"
+      },
+      {
+        "relative_path": "alcohol/3002a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-461"
+      },
+      {
+        "relative_path": "alcohol/3003a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-462"
+      },
+      {
+        "relative_path": "alcohol/3006a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-464"
+      },
+      {
+        "relative_path": "alcohol/3008a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-466"
+      },
+      {
+        "relative_path": "alcohol/3009a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-467"
+      },
+      {
+        "relative_path": "alcohol/3010a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-468"
+      },
+      {
+        "relative_path": "alcohol/3012a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-470"
+      },
+      {
+        "relative_path": "alcohol/3013a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-471"
+      },
+      {
+        "relative_path": "alcohol/3016a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-474"
+      },
+      {
+        "relative_path": "alcohol/3017a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-475"
+      },
+      {
+        "relative_path": "alcohol/3018a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-476"
+      },
+      {
+        "relative_path": "alcohol/3019a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-477"
+      },
+      {
+        "relative_path": "alcohol/3023a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-480"
+      },
+      {
+        "relative_path": "alcohol/3025a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-482"
+      },
+      {
+        "relative_path": "alcohol/3026a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-483"
+      },
+      {
+        "relative_path": "alcohol/3028a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-485"
+      },
+      {
+        "relative_path": "alcohol/3029a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-486"
+      },
+      {
+        "relative_path": "alcohol/3031a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-487"
+      },
+      {
+        "relative_path": "alcohol/3034a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-490"
+      },
+      {
+        "relative_path": "alcohol/3038a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-493"
+      },
+      {
+        "relative_path": "alcohol/3039a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-494"
+      },
+      {
+        "relative_path": "alcohol/3040a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-495"
+      },
+      {
+        "relative_path": "alcohol/3043a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-498"
+      },
+      {
+        "relative_path": "alcohol/3044a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-499"
+      },
+      {
+        "relative_path": "alcohol/3045a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-500"
+      },
+      {
+        "relative_path": "alcohol/3046a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-501"
+      },
+      {
+        "relative_path": "alcohol/3047a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-502"
+      },
+      {
+        "relative_path": "alcohol/3048a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-503"
+      },
+      {
+        "relative_path": "alcohol/3051a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-506"
+      },
+      {
+        "relative_path": "alcohol/3052a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-507"
+      },
+      {
+        "relative_path": "alcohol/3055a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-510"
+      },
+      {
+        "relative_path": "alcohol/3056a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-511"
+      },
+      {
+        "relative_path": "alcohol/3057a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-512"
+      },
+      {
+        "relative_path": "alcohol/3060a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-515"
+      },
+      {
+        "relative_path": "alcohol/3061a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-516"
+      },
+      {
+        "relative_path": "alcohol/3063a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-518"
+      },
+      {
+        "relative_path": "alcohol/3066a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-520"
+      },
+      {
+        "relative_path": "alcohol/3069a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-522"
+      },
+      {
+        "relative_path": "alcohol/3071a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-524"
+      },
+      {
+        "relative_path": "alcohol/3073a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-525"
+      },
+      {
+        "relative_path": "alcohol/3076a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-527"
+      },
+      {
+        "relative_path": "alcohol/3078a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-529"
+      },
+      {
+        "relative_path": "alcohol/3082a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-532"
+      },
+      {
+        "relative_path": "alcohol/3083a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-533"
+      },
+      {
+        "relative_path": "alcohol/3084a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-534"
+      },
+      {
+        "relative_path": "alcohol/3086a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-536"
+      },
+      {
+        "relative_path": "alcohol/3088a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-538"
+      },
+      {
+        "relative_path": "alcohol/3089a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-539"
+      },
+      {
+        "relative_path": "alcohol/3090a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-540"
+      },
+      {
+        "relative_path": "alcohol/3092a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-542"
+      },
+      {
+        "relative_path": "alcohol/3093a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-543"
+      },
+      {
+        "relative_path": "alcohol/3094a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-544"
+      },
+      {
+        "relative_path": "alcohol/3097a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-547"
+      },
+      {
+        "relative_path": "alcohol/3098a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-548"
+      },
+      {
+        "relative_path": "alcohol/3099a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-549"
+      },
+      {
+        "relative_path": "non_alcohol/0002na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-551"
+      },
+      {
+        "relative_path": "non_alcohol/0005na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-552"
+      },
+      {
+        "relative_path": "non_alcohol/0008na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-555"
+      },
+      {
+        "relative_path": "non_alcohol/0009na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-556"
+      },
+      {
+        "relative_path": "non_alcohol/0010na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-557"
+      },
+      {
+        "relative_path": "non_alcohol/0012na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-559"
+      },
+      {
+        "relative_path": "non_alcohol/0013na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-560"
+      },
+      {
+        "relative_path": "non_alcohol/0014na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-561"
+      },
+      {
+        "relative_path": "non_alcohol/0017na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-564"
+      },
+      {
+        "relative_path": "non_alcohol/0018na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-565"
+      },
+      {
+        "relative_path": "non_alcohol/0019na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-566"
+      },
+      {
+        "relative_path": "non_alcohol/0022na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-569"
+      },
+      {
+        "relative_path": "non_alcohol/0023na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-570"
+      },
+      {
+        "relative_path": "non_alcohol/0025na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-572"
+      },
+      {
+        "relative_path": "non_alcohol/0027na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-574"
+      },
+      {
+        "relative_path": "non_alcohol/0028na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-575"
+      },
+      {
+        "relative_path": "non_alcohol/0030na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-577"
+      },
+      {
+        "relative_path": "non_alcohol/0032na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-579"
+      },
+      {
+        "relative_path": "non_alcohol/0033na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-580"
+      },
+      {
+        "relative_path": "non_alcohol/0036na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-583"
+      },
+      {
+        "relative_path": "non_alcohol/0037na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-584"
+      },
+      {
+        "relative_path": "non_alcohol/0040na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-587"
+      },
+      {
+        "relative_path": "non_alcohol/0041na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-588"
+      },
+      {
+        "relative_path": "non_alcohol/0042na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-589"
+      },
+      {
+        "relative_path": "non_alcohol/0044na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-591"
+      },
+      {
+        "relative_path": "non_alcohol/0045na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-592"
+      },
+      {
+        "relative_path": "non_alcohol/0046na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-593"
+      },
+      {
+        "relative_path": "non_alcohol/0049na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-596"
+      },
+      {
+        "relative_path": "non_alcohol/0050na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-597"
+      },
+      {
+        "relative_path": "non_alcohol/0051na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-598"
+      },
+      {
+        "relative_path": "non_alcohol/0053na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-600"
+      },
+      {
+        "relative_path": "non_alcohol/0055na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-601"
+      },
+      {
+        "relative_path": "non_alcohol/0057na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-603"
+      },
+      {
+        "relative_path": "non_alcohol/0059na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-605"
+      },
+      {
+        "relative_path": "non_alcohol/0060na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-606"
+      },
+      {
+        "relative_path": "non_alcohol/0063na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-609"
+      },
+      {
+        "relative_path": "non_alcohol/0064na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-610"
+      },
+      {
+        "relative_path": "non_alcohol/0067na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-613"
+      },
+      {
+        "relative_path": "non_alcohol/0068na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-614"
+      },
+      {
+        "relative_path": "non_alcohol/0069na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-615"
+      },
+      {
+        "relative_path": "non_alcohol/0072na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-618"
+      },
+      {
+        "relative_path": "non_alcohol/0073na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-619"
+      },
+      {
+        "relative_path": "non_alcohol/0077na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-622"
+      },
+      {
+        "relative_path": "non_alcohol/0078na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-623"
+      },
+      {
+        "relative_path": "non_alcohol/0079na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-624"
+      },
+      {
+        "relative_path": "non_alcohol/0082na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-627"
+      },
+      {
+        "relative_path": "non_alcohol/0083na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-628"
+      },
+      {
+        "relative_path": "non_alcohol/0084na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-629"
+      },
+      {
+        "relative_path": "non_alcohol/0086na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-631"
+      },
+      {
+        "relative_path": "non_alcohol/0087na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-632"
+      },
+      {
+        "relative_path": "non_alcohol/0088na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-633"
+      },
+      {
+        "relative_path": "non_alcohol/0091na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-636"
+      },
+      {
+        "relative_path": "non_alcohol/0092na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-637"
+      },
+      {
+        "relative_path": "non_alcohol/0093na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-638"
+      },
+      {
+        "relative_path": "non_alcohol/0094na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-639"
+      },
+      {
+        "relative_path": "non_alcohol/0096na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-641"
+      },
+      {
+        "relative_path": "non_alcohol/0097na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-642"
+      },
+      {
+        "relative_path": "non_alcohol/0099na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-644"
+      },
+      {
+        "relative_path": "non_alcohol/0101na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-646"
+      },
+      {
+        "relative_path": "non_alcohol/0102na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-647"
+      },
+      {
+        "relative_path": "non_alcohol/0104na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-648"
+      },
+      {
+        "relative_path": "non_alcohol/0106na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-650"
+      },
+      {
+        "relative_path": "non_alcohol/0107na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-651"
+      },
+      {
+        "relative_path": "non_alcohol/0109na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-653"
+      },
+      {
+        "relative_path": "non_alcohol/0111na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-655"
+      },
+      {
+        "relative_path": "non_alcohol/0112na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-656"
+      },
+      {
+        "relative_path": "non_alcohol/0114na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-658"
+      },
+      {
+        "relative_path": "non_alcohol/0118na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-660"
+      },
+      {
+        "relative_path": "non_alcohol/0119na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-661"
+      },
+      {
+        "relative_path": "non_alcohol/0122na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-664"
+      },
+      {
+        "relative_path": "non_alcohol/0123na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-665"
+      },
+      {
+        "relative_path": "non_alcohol/0125na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-667"
+      },
+      {
+        "relative_path": "non_alcohol/0127na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-669"
+      },
+      {
+        "relative_path": "non_alcohol/0131na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-672"
+      },
+      {
+        "relative_path": "non_alcohol/0132na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-673"
+      },
+      {
+        "relative_path": "non_alcohol/0133na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-674"
+      },
+      {
+        "relative_path": "non_alcohol/0135na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-676"
+      },
+      {
+        "relative_path": "non_alcohol/0137na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-678"
+      },
+      {
+        "relative_path": "non_alcohol/0138na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-679"
+      },
+      {
+        "relative_path": "non_alcohol/0139na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-680"
+      },
+      {
+        "relative_path": "non_alcohol/0141na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-681"
+      },
+      {
+        "relative_path": "non_alcohol/0143na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-683"
+      },
+      {
+        "relative_path": "non_alcohol/0146na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-686"
+      },
+      {
+        "relative_path": "non_alcohol/0147na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-687"
+      },
+      {
+        "relative_path": "non_alcohol/0148na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-688"
+      },
+      {
+        "relative_path": "non_alcohol/0150na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-690"
+      },
+      {
+        "relative_path": "non_alcohol/0151na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-691"
+      },
+      {
+        "relative_path": "non_alcohol/0152na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-692"
+      },
+      {
+        "relative_path": "non_alcohol/0153na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-693"
+      },
+      {
+        "relative_path": "non_alcohol/0157na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-696"
+      },
+      {
+        "relative_path": "non_alcohol/0159na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-697"
+      },
+      {
+        "relative_path": "non_alcohol/0161na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-699"
+      },
+      {
+        "relative_path": "non_alcohol/0162na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-700"
+      },
+      {
+        "relative_path": "non_alcohol/0164na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-702"
+      },
+      {
+        "relative_path": "non_alcohol/0166na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-704"
+      },
+      {
+        "relative_path": "non_alcohol/0167na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-705"
+      },
+      {
+        "relative_path": "non_alcohol/0170na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-708"
+      },
+      {
+        "relative_path": "non_alcohol/0171na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-709"
+      },
+      {
+        "relative_path": "non_alcohol/0174na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-711"
+      },
+      {
+        "relative_path": "non_alcohol/0176na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-713"
+      },
+      {
+        "relative_path": "non_alcohol/0178na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-714"
+      },
+      {
+        "relative_path": "non_alcohol/0180na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-716"
+      },
+      {
+        "relative_path": "non_alcohol/0182na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-718"
+      },
+      {
+        "relative_path": "non_alcohol/0183na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-719"
+      },
+      {
+        "relative_path": "non_alcohol/0184na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-720"
+      },
+      {
+        "relative_path": "non_alcohol/0186na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-722"
+      },
+      {
+        "relative_path": "non_alcohol/0187na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-723"
+      },
+      {
+        "relative_path": "non_alcohol/0188na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-724"
+      },
+      {
+        "relative_path": "non_alcohol/0191na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-727"
+      },
+      {
+        "relative_path": "non_alcohol/0192na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-728"
+      },
+      {
+        "relative_path": "non_alcohol/0195na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-731"
+      },
+      {
+        "relative_path": "non_alcohol/0196na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-732"
+      },
+      {
+        "relative_path": "non_alcohol/0200na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-735"
+      },
+      {
+        "relative_path": "non_alcohol/0201na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-736"
+      },
+      {
+        "relative_path": "non_alcohol/0202na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-737"
+      },
+      {
+        "relative_path": "non_alcohol/0205na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-740"
+      },
+      {
+        "relative_path": "non_alcohol/0206na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-741"
+      },
+      {
+        "relative_path": "non_alcohol/0207na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-742"
+      },
+      {
+        "relative_path": "non_alcohol/0210na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-745"
+      },
+      {
+        "relative_path": "non_alcohol/0211na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-746"
+      },
+      {
+        "relative_path": "non_alcohol/0214na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-749"
+      },
+      {
+        "relative_path": "non_alcohol/0215na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-750"
+      },
+      {
+        "relative_path": "non_alcohol/0217na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-752"
+      },
+      {
+        "relative_path": "non_alcohol/0219na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-754"
+      },
+      {
+        "relative_path": "non_alcohol/0220na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-755"
+      },
+      {
+        "relative_path": "non_alcohol/0222na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-757"
+      },
+      {
+        "relative_path": "non_alcohol/0224na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-759"
+      },
+      {
+        "relative_path": "non_alcohol/0226na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-761"
+      },
+      {
+        "relative_path": "non_alcohol/0229na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-763"
+      },
+      {
+        "relative_path": "non_alcohol/0230na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-764"
+      },
+      {
+        "relative_path": "non_alcohol/0232na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-765"
+      },
+      {
+        "relative_path": "non_alcohol/0235na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-768"
+      },
+      {
+        "relative_path": "non_alcohol/0236na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-769"
+      },
+      {
+        "relative_path": "non_alcohol/0237na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-770"
+      },
+      {
+        "relative_path": "non_alcohol/0238na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-771"
+      },
+      {
+        "relative_path": "non_alcohol/0239na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-772"
+      },
+      {
+        "relative_path": "non_alcohol/0242na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-775"
+      },
+      {
+        "relative_path": "non_alcohol/0244na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-777"
+      },
+      {
+        "relative_path": "non_alcohol/0245na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-778"
+      },
+      {
+        "relative_path": "non_alcohol/0247na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-779"
+      },
+      {
+        "relative_path": "non_alcohol/0249na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-781"
+      },
+      {
+        "relative_path": "non_alcohol/0250na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-782"
+      },
+      {
+        "relative_path": "non_alcohol/0251na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-783"
+      },
+      {
+        "relative_path": "non_alcohol/0253na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-785"
+      },
+      {
+        "relative_path": "non_alcohol/0255na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-787"
+      },
+      {
+        "relative_path": "non_alcohol/0256na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-788"
+      },
+      {
+        "relative_path": "non_alcohol/0258na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-790"
+      },
+      {
+        "relative_path": "non_alcohol/0259na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-791"
+      },
+      {
+        "relative_path": "non_alcohol/0260na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-792"
+      },
+      {
+        "relative_path": "non_alcohol/0263na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-795"
+      },
+      {
+        "relative_path": "non_alcohol/0264na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-796"
+      },
+      {
+        "relative_path": "non_alcohol/0267na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-799"
+      },
+      {
+        "relative_path": "non_alcohol/0269na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-801"
+      },
+      {
+        "relative_path": "non_alcohol/0271na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-803"
+      },
+      {
+        "relative_path": "non_alcohol/0272na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-804"
+      },
+      {
+        "relative_path": "non_alcohol/0275na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-806"
+      },
+      {
+        "relative_path": "non_alcohol/0277na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-808"
+      },
+      {
+        "relative_path": "non_alcohol/0278na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-809"
+      },
+      {
+        "relative_path": "non_alcohol/0280na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-811"
+      },
+      {
+        "relative_path": "non_alcohol/0281na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-812"
+      },
+      {
+        "relative_path": "non_alcohol/0282na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-813"
+      },
+      {
+        "relative_path": "non_alcohol/0284na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-815"
+      },
+      {
+        "relative_path": "non_alcohol/0286na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-817"
+      },
+      {
+        "relative_path": "non_alcohol/0287na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-818"
+      },
+      {
+        "relative_path": "non_alcohol/0290na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-820"
+      },
+      {
+        "relative_path": "non_alcohol/0291na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-821"
+      },
+      {
+        "relative_path": "non_alcohol/0292na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-822"
+      },
+      {
+        "relative_path": "non_alcohol/0295na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-824"
+      },
+      {
+        "relative_path": "non_alcohol/0298na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-826"
+      },
+      {
+        "relative_path": "non_alcohol/0299na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-827"
+      },
+      {
+        "relative_path": "non_alcohol/0300na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-828"
+      },
+      {
+        "relative_path": "non_alcohol/0302na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-830"
+      },
+      {
+        "relative_path": "non_alcohol/0303na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-831"
+      },
+      {
+        "relative_path": "non_alcohol/0305na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-833"
+      },
+      {
+        "relative_path": "non_alcohol/0307na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-835"
+      },
+      {
+        "relative_path": "non_alcohol/0308na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-836"
+      },
+      {
+        "relative_path": "non_alcohol/0311na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-839"
+      },
+      {
+        "relative_path": "non_alcohol/0313na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-840"
+      },
+      {
+        "relative_path": "non_alcohol/0316na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-843"
+      },
+      {
+        "relative_path": "non_alcohol/0317na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-844"
+      },
+      {
+        "relative_path": "non_alcohol/0318na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-845"
+      },
+      {
+        "relative_path": "non_alcohol/0320na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-847"
+      },
+      {
+        "relative_path": "non_alcohol/0321na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-848"
+      },
+      {
+        "relative_path": "non_alcohol/0323na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-850"
+      },
+      {
+        "relative_path": "non_alcohol/0326na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-853"
+      },
+      {
+        "relative_path": "non_alcohol/0328na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-854"
+      },
+      {
+        "relative_path": "non_alcohol/0331na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-857"
+      },
+      {
+        "relative_path": "non_alcohol/0332na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-858"
+      },
+      {
+        "relative_path": "non_alcohol/0333na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-859"
+      },
+      {
+        "relative_path": "non_alcohol/0334na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-860"
+      },
+      {
+        "relative_path": "non_alcohol/0336na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-862"
+      },
+      {
+        "relative_path": "non_alcohol/0337na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-863"
+      },
+      {
+        "relative_path": "non_alcohol/0339na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-865"
+      },
+      {
+        "relative_path": "non_alcohol/0341na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-867"
+      },
+      {
+        "relative_path": "non_alcohol/0342na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-868"
+      },
+      {
+        "relative_path": "non_alcohol/0345na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-871"
+      },
+      {
+        "relative_path": "non_alcohol/0346na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-872"
+      },
+      {
+        "relative_path": "non_alcohol/0348na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-874"
+      },
+      {
+        "relative_path": "non_alcohol/0350na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-876"
+      },
+      {
+        "relative_path": "non_alcohol/0351na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-877"
+      },
+      {
+        "relative_path": "non_alcohol/0352na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-878"
+      },
+      {
+        "relative_path": "non_alcohol/0356na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-881"
+      },
+      {
+        "relative_path": "non_alcohol/0358na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-883"
+      },
+      {
+        "relative_path": "non_alcohol/0360na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-885"
+      },
+      {
+        "relative_path": "non_alcohol/0361na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-886"
+      },
+      {
+        "relative_path": "non_alcohol/0363na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-888"
+      },
+      {
+        "relative_path": "non_alcohol/0364na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-889"
+      },
+      {
+        "relative_path": "non_alcohol/0365na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-890"
+      },
+      {
+        "relative_path": "non_alcohol/0366na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-891"
+      },
+      {
+        "relative_path": "non_alcohol/0369na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-894"
+      },
+      {
+        "relative_path": "non_alcohol/0370na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-895"
+      },
+      {
+        "relative_path": "non_alcohol/0374na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-898"
+      },
+      {
+        "relative_path": "non_alcohol/0375na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-899"
+      },
+      {
+        "relative_path": "non_alcohol/0376na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-900"
+      },
+      {
+        "relative_path": "non_alcohol/0378na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-902"
+      },
+      {
+        "relative_path": "non_alcohol/0379na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-903"
+      },
+      {
+        "relative_path": "non_alcohol/0382na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-906"
+      },
+      {
+        "relative_path": "non_alcohol/0383na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-907"
+      },
+      {
+        "relative_path": "non_alcohol/0384na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-908"
+      },
+      {
+        "relative_path": "non_alcohol/0387na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-911"
+      },
+      {
+        "relative_path": "non_alcohol/0388na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-912"
+      },
+      {
+        "relative_path": "non_alcohol/0392na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-915"
+      },
+      {
+        "relative_path": "non_alcohol/0395na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-916"
+      },
+      {
+        "relative_path": "non_alcohol/0396na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-917"
+      },
+      {
+        "relative_path": "non_alcohol/0399na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-920"
+      },
+      {
+        "relative_path": "non_alcohol/0400na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-921"
+      },
+      {
+        "relative_path": "non_alcohol/0402na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-923"
+      },
+      {
+        "relative_path": "non_alcohol/0404na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-925"
+      },
+      {
+        "relative_path": "non_alcohol/0405na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-926"
+      },
+      {
+        "relative_path": "non_alcohol/0407na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-928"
+      },
+      {
+        "relative_path": "non_alcohol/0409na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-930"
+      },
+      {
+        "relative_path": "non_alcohol/0410na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-931"
+      },
+      {
+        "relative_path": "non_alcohol/0413na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-934"
+      },
+      {
+        "relative_path": "non_alcohol/0414na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-935"
+      },
+      {
+        "relative_path": "non_alcohol/0418na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-938"
+      },
+      {
+        "relative_path": "non_alcohol/0419na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-939"
+      },
+      {
+        "relative_path": "non_alcohol/0421na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-941"
+      },
+      {
+        "relative_path": "non_alcohol/0422na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-942"
+      },
+      {
+        "relative_path": "non_alcohol/0423na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-943"
+      },
+      {
+        "relative_path": "non_alcohol/0425na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-945"
+      },
+      {
+        "relative_path": "non_alcohol/0428na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-948"
+      },
+      {
+        "relative_path": "non_alcohol/0429na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-949"
+      },
+      {
+        "relative_path": "non_alcohol/0431na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-951"
+      },
+      {
+        "relative_path": "non_alcohol/0432na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-952"
+      },
+      {
+        "relative_path": "non_alcohol/0434na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-953"
+      },
+      {
+        "relative_path": "non_alcohol/0435na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-954"
+      },
+      {
+        "relative_path": "non_alcohol/0438na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-957"
+      },
+      {
+        "relative_path": "non_alcohol/0439na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-958"
+      },
+      {
+        "relative_path": "non_alcohol/0440na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-959"
+      },
+      {
+        "relative_path": "non_alcohol/0442na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-961"
+      },
+      {
+        "relative_path": "non_alcohol/0443na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-962"
+      },
+      {
+        "relative_path": "non_alcohol/0444na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-963"
+      },
+      {
+        "relative_path": "non_alcohol/0447na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-966"
+      },
+      {
+        "relative_path": "non_alcohol/0448na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-967"
+      },
+      {
+        "relative_path": "non_alcohol/0449na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-968"
+      },
+      {
+        "relative_path": "non_alcohol/0451na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-970"
+      },
+      {
+        "relative_path": "non_alcohol/0452na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-971"
+      },
+      {
+        "relative_path": "non_alcohol/0455na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-974"
+      },
+      {
+        "relative_path": "non_alcohol/0456na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-975"
+      },
+      {
+        "relative_path": "non_alcohol/0457na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-976"
+      },
+      {
+        "relative_path": "non_alcohol/0460na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-979"
+      },
+      {
+        "relative_path": "non_alcohol/0461na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-980"
+      },
+      {
+        "relative_path": "non_alcohol/0464na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-983"
+      },
+      {
+        "relative_path": "non_alcohol/0465na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-984"
+      },
+      {
+        "relative_path": "non_alcohol/0466na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-985"
+      },
+      {
+        "relative_path": "non_alcohol/0469na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-988"
+      },
+      {
+        "relative_path": "non_alcohol/0471na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-989"
+      },
+      {
+        "relative_path": "non_alcohol/0472na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-990"
+      },
+      {
+        "relative_path": "non_alcohol/0475na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-993"
+      },
+      {
+        "relative_path": "non_alcohol/0476na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-994"
+      },
+      {
+        "relative_path": "non_alcohol/0478na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-996"
+      },
+      {
+        "relative_path": "non_alcohol/0480na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-998"
+      },
+      {
+        "relative_path": "non_alcohol/0481na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-999"
+      },
+      {
+        "relative_path": "non_alcohol/0482na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1000"
+      },
+      {
+        "relative_path": "non_alcohol/0486na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1002"
+      },
+      {
+        "relative_path": "non_alcohol/0488na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1004"
+      },
+      {
+        "relative_path": "non_alcohol/0490na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1005"
+      },
+      {
+        "relative_path": "non_alcohol/0492na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1007"
+      },
+      {
+        "relative_path": "non_alcohol/0495na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1009"
+      },
+      {
+        "relative_path": "non_alcohol/0498na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1011"
+      },
+      {
+        "relative_path": "non_alcohol/0499na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1012"
+      },
+      {
+        "relative_path": "non_alcohol/3000na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1013"
+      },
+      {
+        "relative_path": "non_alcohol/3003na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1016"
+      },
+      {
+        "relative_path": "non_alcohol/3007na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1018"
+      },
+      {
+        "relative_path": "non_alcohol/3008na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1019"
+      },
+      {
+        "relative_path": "non_alcohol/3009na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1020"
+      },
+      {
+        "relative_path": "non_alcohol/3011na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1022"
+      },
+      {
+        "relative_path": "non_alcohol/3012na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1023"
+      },
+      {
+        "relative_path": "non_alcohol/3014na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1025"
+      },
+      {
+        "relative_path": "non_alcohol/3017na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1027"
+      },
+      {
+        "relative_path": "non_alcohol/3018na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1028"
+      },
+      {
+        "relative_path": "non_alcohol/3021na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1031"
+      },
+      {
+        "relative_path": "non_alcohol/3022na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1032"
+      },
+      {
+        "relative_path": "non_alcohol/3026na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1035"
+      },
+      {
+        "relative_path": "non_alcohol/3027na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1036"
+      },
+      {
+        "relative_path": "non_alcohol/3028na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1037"
+      },
+      {
+        "relative_path": "non_alcohol/3035na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1040"
+      },
+      {
+        "relative_path": "non_alcohol/3036na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1041"
+      },
+      {
+        "relative_path": "non_alcohol/3039na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1043"
+      },
+      {
+        "relative_path": "non_alcohol/3041na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1045"
+      },
+      {
+        "relative_path": "non_alcohol/3042na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1046"
+      },
+      {
+        "relative_path": "non_alcohol/3044na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1048"
+      },
+      {
+        "relative_path": "non_alcohol/3046na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1050"
+      },
+      {
+        "relative_path": "non_alcohol/3049na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1053"
+      },
+      {
+        "relative_path": "non_alcohol/3050na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1054"
+      },
+      {
+        "relative_path": "non_alcohol/3051na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1055"
+      },
+      {
+        "relative_path": "non_alcohol/3053na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1057"
+      },
+      {
+        "relative_path": "non_alcohol/3055na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1059"
+      },
+      {
+        "relative_path": "non_alcohol/3056na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1060"
+      },
+      {
+        "relative_path": "non_alcohol/3059na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1063"
+      },
+      {
+        "relative_path": "non_alcohol/3060na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1064"
+      },
+      {
+        "relative_path": "non_alcohol/3061na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1065"
+      },
+      {
+        "relative_path": "non_alcohol/3064na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1068"
+      },
+      {
+        "relative_path": "non_alcohol/3065na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1069"
+      },
+      {
+        "relative_path": "non_alcohol/3067na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1070"
+      },
+      {
+        "relative_path": "non_alcohol/3069na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1072"
+      },
+      {
+        "relative_path": "non_alcohol/3070na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1073"
+      },
+      {
+        "relative_path": "non_alcohol/3073na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1076"
+      },
+      {
+        "relative_path": "non_alcohol/3074na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1077"
+      },
+      {
+        "relative_path": "non_alcohol/3075na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1078"
+      },
+      {
+        "relative_path": "non_alcohol/3079na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1080"
+      },
+      {
+        "relative_path": "non_alcohol/3080na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1081"
+      },
+      {
+        "relative_path": "non_alcohol/3081na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1082"
+      },
+      {
+        "relative_path": "non_alcohol/3082na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1083"
+      },
+      {
+        "relative_path": "non_alcohol/3085na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1085"
+      },
+      {
+        "relative_path": "non_alcohol/3087na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1087"
+      },
+      {
+        "relative_path": "non_alcohol/3089na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1089"
+      },
+      {
+        "relative_path": "non_alcohol/3090na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1090"
+      },
+      {
+        "relative_path": "non_alcohol/3091na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1091"
+      },
+      {
+        "relative_path": "non_alcohol/3092na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1092"
+      },
+      {
+        "relative_path": "non_alcohol/3093na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1093"
+      },
+      {
+        "relative_path": "non_alcohol/3096na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1096"
+      },
+      {
+        "relative_path": "non_alcohol/3097na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1097"
+      }
+    ],
+    "validation": [
+      {
+        "relative_path": "alcohol/0001a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-1"
+      },
+      {
+        "relative_path": "alcohol/0006a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-5"
+      },
+      {
+        "relative_path": "alcohol/0016a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-14"
+      },
+      {
+        "relative_path": "alcohol/0020a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-18"
+      },
+      {
+        "relative_path": "alcohol/0021a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-19"
+      },
+      {
+        "relative_path": "alcohol/0025a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-23"
+      },
+      {
+        "relative_path": "alcohol/0029a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-27"
+      },
+      {
+        "relative_path": "alcohol/0034a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-32"
+      },
+      {
+        "relative_path": "alcohol/0035a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-33"
+      },
+      {
+        "relative_path": "alcohol/0050a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-47"
+      },
+      {
+        "relative_path": "alcohol/0060a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-55"
+      },
+      {
+        "relative_path": "alcohol/0061a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-56"
+      },
+      {
+        "relative_path": "alcohol/0064a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-59"
+      },
+      {
+        "relative_path": "alcohol/0071a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-65"
+      },
+      {
+        "relative_path": "alcohol/0075a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-68"
+      },
+      {
+        "relative_path": "alcohol/0079a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-72"
+      },
+      {
+        "relative_path": "alcohol/0087a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-79"
+      },
+      {
+        "relative_path": "alcohol/0090a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-82"
+      },
+      {
+        "relative_path": "alcohol/0095a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-86"
+      },
+      {
+        "relative_path": "alcohol/0098a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-89"
+      },
+      {
+        "relative_path": "alcohol/0104a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-95"
+      },
+      {
+        "relative_path": "alcohol/0118a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-108"
+      },
+      {
+        "relative_path": "alcohol/0123a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-113"
+      },
+      {
+        "relative_path": "alcohol/0126a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-116"
+      },
+      {
+        "relative_path": "alcohol/0132a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-121"
+      },
+      {
+        "relative_path": "alcohol/0137a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-126"
+      },
+      {
+        "relative_path": "alcohol/0144a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-132"
+      },
+      {
+        "relative_path": "alcohol/0146a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-134"
+      },
+      {
+        "relative_path": "alcohol/0156a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-144"
+      },
+      {
+        "relative_path": "alcohol/0162a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-150"
+      },
+      {
+        "relative_path": "alcohol/0164a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-152"
+      },
+      {
+        "relative_path": "alcohol/0171a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-159"
+      },
+      {
+        "relative_path": "alcohol/0175a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-163"
+      },
+      {
+        "relative_path": "alcohol/0179a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-167"
+      },
+      {
+        "relative_path": "alcohol/0186a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-174"
+      },
+      {
+        "relative_path": "alcohol/0187a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-175"
+      },
+      {
+        "relative_path": "alcohol/0197a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-184"
+      },
+      {
+        "relative_path": "alcohol/0208a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-195"
+      },
+      {
+        "relative_path": "alcohol/0213a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-199"
+      },
+      {
+        "relative_path": "alcohol/0216a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-201"
+      },
+      {
+        "relative_path": "alcohol/0223a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-208"
+      },
+      {
+        "relative_path": "alcohol/0229a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-211"
+      },
+      {
+        "relative_path": "alcohol/0233a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-215"
+      },
+      {
+        "relative_path": "alcohol/0238a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-220"
+      },
+      {
+        "relative_path": "alcohol/0242a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-224"
+      },
+      {
+        "relative_path": "alcohol/0252a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-234"
+      },
+      {
+        "relative_path": "alcohol/0257a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-239"
+      },
+      {
+        "relative_path": "alcohol/0265a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-245"
+      },
+      {
+        "relative_path": "alcohol/0267a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-247"
+      },
+      {
+        "relative_path": "alcohol/0274a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-254"
+      },
+      {
+        "relative_path": "alcohol/0276a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-256"
+      },
+      {
+        "relative_path": "alcohol/0282a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-262"
+      },
+      {
+        "relative_path": "alcohol/0286a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-266"
+      },
+      {
+        "relative_path": "alcohol/0295a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-275"
+      },
+      {
+        "relative_path": "alcohol/0300a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-279"
+      },
+      {
+        "relative_path": "alcohol/0305a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-284"
+      },
+      {
+        "relative_path": "alcohol/0309a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-288"
+      },
+      {
+        "relative_path": "alcohol/0316a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-295"
+      },
+      {
+        "relative_path": "alcohol/0319a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-298"
+      },
+      {
+        "relative_path": "alcohol/0321a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-300"
+      },
+      {
+        "relative_path": "alcohol/0327a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-305"
+      },
+      {
+        "relative_path": "alcohol/0333a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-311"
+      },
+      {
+        "relative_path": "alcohol/0339a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-316"
+      },
+      {
+        "relative_path": "alcohol/0348a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-325"
+      },
+      {
+        "relative_path": "alcohol/0356a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-332"
+      },
+      {
+        "relative_path": "alcohol/0361a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-337"
+      },
+      {
+        "relative_path": "alcohol/0365a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-341"
+      },
+      {
+        "relative_path": "alcohol/0373a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-349"
+      },
+      {
+        "relative_path": "alcohol/0374a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-350"
+      },
+      {
+        "relative_path": "alcohol/0381a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-355"
+      },
+      {
+        "relative_path": "alcohol/0387a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-361"
+      },
+      {
+        "relative_path": "alcohol/0393a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-366"
+      },
+      {
+        "relative_path": "alcohol/0396a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-369"
+      },
+      {
+        "relative_path": "alcohol/0401a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-373"
+      },
+      {
+        "relative_path": "alcohol/0407a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-379"
+      },
+      {
+        "relative_path": "alcohol/0412a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-383"
+      },
+      {
+        "relative_path": "alcohol/0416a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-387"
+      },
+      {
+        "relative_path": "alcohol/0421a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-392"
+      },
+      {
+        "relative_path": "alcohol/0430a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-399"
+      },
+      {
+        "relative_path": "alcohol/0432a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-401"
+      },
+      {
+        "relative_path": "alcohol/0435a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-404"
+      },
+      {
+        "relative_path": "alcohol/0442a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-409"
+      },
+      {
+        "relative_path": "alcohol/0451a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-415"
+      },
+      {
+        "relative_path": "alcohol/0456a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-420"
+      },
+      {
+        "relative_path": "alcohol/0459a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-423"
+      },
+      {
+        "relative_path": "alcohol/0467a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-429"
+      },
+      {
+        "relative_path": "alcohol/0471a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-433"
+      },
+      {
+        "relative_path": "alcohol/0477a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-438"
+      },
+      {
+        "relative_path": "alcohol/0482a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-442"
+      },
+      {
+        "relative_path": "alcohol/0487a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-447"
+      },
+      {
+        "relative_path": "alcohol/0491a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-451"
+      },
+      {
+        "relative_path": "alcohol/0497a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-456"
+      },
+      {
+        "relative_path": "alcohol/3000a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-459"
+      },
+      {
+        "relative_path": "alcohol/3007a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-465"
+      },
+      {
+        "relative_path": "alcohol/3014a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-472"
+      },
+      {
+        "relative_path": "alcohol/3022a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-479"
+      },
+      {
+        "relative_path": "alcohol/3027a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-484"
+      },
+      {
+        "relative_path": "alcohol/3033a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-489"
+      },
+      {
+        "relative_path": "alcohol/3037a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-492"
+      },
+      {
+        "relative_path": "alcohol/3042a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-497"
+      },
+      {
+        "relative_path": "alcohol/3049a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-504"
+      },
+      {
+        "relative_path": "alcohol/3054a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-509"
+      },
+      {
+        "relative_path": "alcohol/3059a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-514"
+      },
+      {
+        "relative_path": "alcohol/3065a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-519"
+      },
+      {
+        "relative_path": "alcohol/3070a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-523"
+      },
+      {
+        "relative_path": "alcohol/3077a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-528"
+      },
+      {
+        "relative_path": "alcohol/3080a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-531"
+      },
+      {
+        "relative_path": "alcohol/3087a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-537"
+      },
+      {
+        "relative_path": "alcohol/3091a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-541"
+      },
+      {
+        "relative_path": "alcohol/3096a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-546"
+      },
+      {
+        "relative_path": "non_alcohol/0007na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-554"
+      },
+      {
+        "relative_path": "non_alcohol/0015na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-562"
+      },
+      {
+        "relative_path": "non_alcohol/0021na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-568"
+      },
+      {
+        "relative_path": "non_alcohol/0024na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-571"
+      },
+      {
+        "relative_path": "non_alcohol/0031na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-578"
+      },
+      {
+        "relative_path": "non_alcohol/0034na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-581"
+      },
+      {
+        "relative_path": "non_alcohol/0038na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-585"
+      },
+      {
+        "relative_path": "non_alcohol/0047na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-594"
+      },
+      {
+        "relative_path": "non_alcohol/0052na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-599"
+      },
+      {
+        "relative_path": "non_alcohol/0058na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-604"
+      },
+      {
+        "relative_path": "non_alcohol/0062na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-608"
+      },
+      {
+        "relative_path": "non_alcohol/0065na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-611"
+      },
+      {
+        "relative_path": "non_alcohol/0070na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-616"
+      },
+      {
+        "relative_path": "non_alcohol/0075na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-620"
+      },
+      {
+        "relative_path": "non_alcohol/0080na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-625"
+      },
+      {
+        "relative_path": "non_alcohol/0085na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-630"
+      },
+      {
+        "relative_path": "non_alcohol/0090na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-635"
+      },
+      {
+        "relative_path": "non_alcohol/0095na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-640"
+      },
+      {
+        "relative_path": "non_alcohol/0100na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-645"
+      },
+      {
+        "relative_path": "non_alcohol/0110na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-654"
+      },
+      {
+        "relative_path": "non_alcohol/0115na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-659"
+      },
+      {
+        "relative_path": "non_alcohol/0121na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-663"
+      },
+      {
+        "relative_path": "non_alcohol/0124na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-666"
+      },
+      {
+        "relative_path": "non_alcohol/0128na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-670"
+      },
+      {
+        "relative_path": "non_alcohol/0136na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-677"
+      },
+      {
+        "relative_path": "non_alcohol/0144na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-684"
+      },
+      {
+        "relative_path": "non_alcohol/0149na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-689"
+      },
+      {
+        "relative_path": "non_alcohol/0156na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-695"
+      },
+      {
+        "relative_path": "non_alcohol/0160na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-698"
+      },
+      {
+        "relative_path": "non_alcohol/0165na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-703"
+      },
+      {
+        "relative_path": "non_alcohol/0168na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-706"
+      },
+      {
+        "relative_path": "non_alcohol/0173na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-710"
+      },
+      {
+        "relative_path": "non_alcohol/0179na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-715"
+      },
+      {
+        "relative_path": "non_alcohol/0190na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-726"
+      },
+      {
+        "relative_path": "non_alcohol/0193na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-729"
+      },
+      {
+        "relative_path": "non_alcohol/0198na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-733"
+      },
+      {
+        "relative_path": "non_alcohol/0204na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-739"
+      },
+      {
+        "relative_path": "non_alcohol/0209na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-744"
+      },
+      {
+        "relative_path": "non_alcohol/0212na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-747"
+      },
+      {
+        "relative_path": "non_alcohol/0216na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-751"
+      },
+      {
+        "relative_path": "non_alcohol/0223na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-758"
+      },
+      {
+        "relative_path": "non_alcohol/0227na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-762"
+      },
+      {
+        "relative_path": "non_alcohol/0234na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-767"
+      },
+      {
+        "relative_path": "non_alcohol/0240na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-773"
+      },
+      {
+        "relative_path": "non_alcohol/0241na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-774"
+      },
+      {
+        "relative_path": "non_alcohol/0248na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-780"
+      },
+      {
+        "relative_path": "non_alcohol/0252na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-784"
+      },
+      {
+        "relative_path": "non_alcohol/0261na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-793"
+      },
+      {
+        "relative_path": "non_alcohol/0266na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-798"
+      },
+      {
+        "relative_path": "non_alcohol/0270na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-802"
+      },
+      {
+        "relative_path": "non_alcohol/0273na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-805"
+      },
+      {
+        "relative_path": "non_alcohol/0279na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-810"
+      },
+      {
+        "relative_path": "non_alcohol/0285na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-816"
+      },
+      {
+        "relative_path": "non_alcohol/0297na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-825"
+      },
+      {
+        "relative_path": "non_alcohol/0301na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-829"
+      },
+      {
+        "relative_path": "non_alcohol/0306na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-834"
+      },
+      {
+        "relative_path": "non_alcohol/0310na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-838"
+      },
+      {
+        "relative_path": "non_alcohol/0315na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-842"
+      },
+      {
+        "relative_path": "non_alcohol/0319na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-846"
+      },
+      {
+        "relative_path": "non_alcohol/0324na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-851"
+      },
+      {
+        "relative_path": "non_alcohol/0330na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-856"
+      },
+      {
+        "relative_path": "non_alcohol/0340na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-866"
+      },
+      {
+        "relative_path": "non_alcohol/0344na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-870"
+      },
+      {
+        "relative_path": "non_alcohol/0349na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-875"
+      },
+      {
+        "relative_path": "non_alcohol/0355na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-880"
+      },
+      {
+        "relative_path": "non_alcohol/0357na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-882"
+      },
+      {
+        "relative_path": "non_alcohol/0368na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-893"
+      },
+      {
+        "relative_path": "non_alcohol/0373na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-897"
+      },
+      {
+        "relative_path": "non_alcohol/0377na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-901"
+      },
+      {
+        "relative_path": "non_alcohol/0380na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-904"
+      },
+      {
+        "relative_path": "non_alcohol/0386na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-910"
+      },
+      {
+        "relative_path": "non_alcohol/0390na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-913"
+      },
+      {
+        "relative_path": "non_alcohol/0397na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-918"
+      },
+      {
+        "relative_path": "non_alcohol/0401na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-922"
+      },
+      {
+        "relative_path": "non_alcohol/0406na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-927"
+      },
+      {
+        "relative_path": "non_alcohol/0412na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-933"
+      },
+      {
+        "relative_path": "non_alcohol/0417na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-937"
+      },
+      {
+        "relative_path": "non_alcohol/0420na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-940"
+      },
+      {
+        "relative_path": "non_alcohol/0426na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-946"
+      },
+      {
+        "relative_path": "non_alcohol/0436na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-955"
+      },
+      {
+        "relative_path": "non_alcohol/0441na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-960"
+      },
+      {
+        "relative_path": "non_alcohol/0446na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-965"
+      },
+      {
+        "relative_path": "non_alcohol/0450na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-969"
+      },
+      {
+        "relative_path": "non_alcohol/0453na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-972"
+      },
+      {
+        "relative_path": "non_alcohol/0458na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-977"
+      },
+      {
+        "relative_path": "non_alcohol/0463na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-982"
+      },
+      {
+        "relative_path": "non_alcohol/0467na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-986"
+      },
+      {
+        "relative_path": "non_alcohol/0474na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-992"
+      },
+      {
+        "relative_path": "non_alcohol/0477na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-995"
+      },
+      {
+        "relative_path": "non_alcohol/0487na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1003"
+      },
+      {
+        "relative_path": "non_alcohol/0493na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1008"
+      },
+      {
+        "relative_path": "non_alcohol/3001na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1014"
+      },
+      {
+        "relative_path": "non_alcohol/3006na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1017"
+      },
+      {
+        "relative_path": "non_alcohol/3010na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1021"
+      },
+      {
+        "relative_path": "non_alcohol/3013na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1024"
+      },
+      {
+        "relative_path": "non_alcohol/3019na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1029"
+      },
+      {
+        "relative_path": "non_alcohol/3025na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1034"
+      },
+      {
+        "relative_path": "non_alcohol/3033na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1039"
+      },
+      {
+        "relative_path": "non_alcohol/3037na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1042"
+      },
+      {
+        "relative_path": "non_alcohol/3045na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1049"
+      },
+      {
+        "relative_path": "non_alcohol/3048na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1052"
+      },
+      {
+        "relative_path": "non_alcohol/3052na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1056"
+      },
+      {
+        "relative_path": "non_alcohol/3058na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1062"
+      },
+      {
+        "relative_path": "non_alcohol/3062na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1066"
+      },
+      {
+        "relative_path": "non_alcohol/3068na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1071"
+      },
+      {
+        "relative_path": "non_alcohol/3072na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1075"
+      },
+      {
+        "relative_path": "non_alcohol/3086na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1086"
+      },
+      {
+        "relative_path": "non_alcohol/3088na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1088"
+      },
+      {
+        "relative_path": "non_alcohol/3095na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1095"
+      },
+      {
+        "relative_path": "non_alcohol/3098na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1098"
+      }
+    ],
+    "test": [
+      {
+        "relative_path": "alcohol/0000a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-0"
+      },
+      {
+        "relative_path": "alcohol/0007a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-6"
+      },
+      {
+        "relative_path": "alcohol/0008a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-7"
+      },
+      {
+        "relative_path": "alcohol/0024a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-22"
+      },
+      {
+        "relative_path": "alcohol/0030a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-28"
+      },
+      {
+        "relative_path": "alcohol/0033a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-31"
+      },
+      {
+        "relative_path": "alcohol/0040a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-37"
+      },
+      {
+        "relative_path": "alcohol/0044a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-41"
+      },
+      {
+        "relative_path": "alcohol/0048a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-45"
+      },
+      {
+        "relative_path": "alcohol/0049a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-46"
+      },
+      {
+        "relative_path": "alcohol/0055a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-50"
+      },
+      {
+        "relative_path": "alcohol/0059a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-54"
+      },
+      {
+        "relative_path": "alcohol/0068a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-63"
+      },
+      {
+        "relative_path": "alcohol/0070a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-64"
+      },
+      {
+        "relative_path": "alcohol/0076a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-69"
+      },
+      {
+        "relative_path": "alcohol/0085a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-77"
+      },
+      {
+        "relative_path": "alcohol/0086a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-78"
+      },
+      {
+        "relative_path": "alcohol/0089a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-81"
+      },
+      {
+        "relative_path": "alcohol/0091a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-83"
+      },
+      {
+        "relative_path": "alcohol/0099a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-90"
+      },
+      {
+        "relative_path": "alcohol/0105a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-96"
+      },
+      {
+        "relative_path": "alcohol/0106a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-97"
+      },
+      {
+        "relative_path": "alcohol/0112a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-102"
+      },
+      {
+        "relative_path": "alcohol/0117a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-107"
+      },
+      {
+        "relative_path": "alcohol/0119a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-109"
+      },
+      {
+        "relative_path": "alcohol/0122a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-112"
+      },
+      {
+        "relative_path": "alcohol/0127a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-117"
+      },
+      {
+        "relative_path": "alcohol/0133a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-122"
+      },
+      {
+        "relative_path": "alcohol/0136a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-125"
+      },
+      {
+        "relative_path": "alcohol/0143a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-131"
+      },
+      {
+        "relative_path": "alcohol/0149a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-137"
+      },
+      {
+        "relative_path": "alcohol/0151a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-139"
+      },
+      {
+        "relative_path": "alcohol/0155a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-143"
+      },
+      {
+        "relative_path": "alcohol/0160a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-148"
+      },
+      {
+        "relative_path": "alcohol/0165a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-153"
+      },
+      {
+        "relative_path": "alcohol/0169a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-157"
+      },
+      {
+        "relative_path": "alcohol/0173a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-161"
+      },
+      {
+        "relative_path": "alcohol/0181a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-169"
+      },
+      {
+        "relative_path": "alcohol/0182a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-170"
+      },
+      {
+        "relative_path": "alcohol/0190a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-177"
+      },
+      {
+        "relative_path": "alcohol/0193a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-180"
+      },
+      {
+        "relative_path": "alcohol/0198a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-185"
+      },
+      {
+        "relative_path": "alcohol/0202a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-189"
+      },
+      {
+        "relative_path": "alcohol/0207a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-194"
+      },
+      {
+        "relative_path": "alcohol/0211a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-198"
+      },
+      {
+        "relative_path": "alcohol/0218a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-203"
+      },
+      {
+        "relative_path": "alcohol/0221a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-206"
+      },
+      {
+        "relative_path": "alcohol/0227a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-210"
+      },
+      {
+        "relative_path": "alcohol/0234a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-216"
+      },
+      {
+        "relative_path": "alcohol/0244a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-226"
+      },
+      {
+        "relative_path": "alcohol/0247a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-229"
+      },
+      {
+        "relative_path": "alcohol/0251a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-233"
+      },
+      {
+        "relative_path": "alcohol/0256a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-238"
+      },
+      {
+        "relative_path": "alcohol/0263a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-243"
+      },
+      {
+        "relative_path": "alcohol/0269a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-249"
+      },
+      {
+        "relative_path": "alcohol/0271a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-251"
+      },
+      {
+        "relative_path": "alcohol/0278a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-258"
+      },
+      {
+        "relative_path": "alcohol/0281a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-261"
+      },
+      {
+        "relative_path": "alcohol/0285a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-265"
+      },
+      {
+        "relative_path": "alcohol/0291a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-271"
+      },
+      {
+        "relative_path": "alcohol/0294a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-274"
+      },
+      {
+        "relative_path": "alcohol/0307a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-286"
+      },
+      {
+        "relative_path": "alcohol/0310a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-289"
+      },
+      {
+        "relative_path": "alcohol/0313a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-292"
+      },
+      {
+        "relative_path": "alcohol/0318a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-297"
+      },
+      {
+        "relative_path": "alcohol/0322a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-301"
+      },
+      {
+        "relative_path": "alcohol/0329a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-307"
+      },
+      {
+        "relative_path": "alcohol/0337a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-314"
+      },
+      {
+        "relative_path": "alcohol/0344a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-321"
+      },
+      {
+        "relative_path": "alcohol/0346a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-323"
+      },
+      {
+        "relative_path": "alcohol/0351a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-328"
+      },
+      {
+        "relative_path": "alcohol/0359a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-335"
+      },
+      {
+        "relative_path": "alcohol/0363a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-339"
+      },
+      {
+        "relative_path": "alcohol/0367a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-343"
+      },
+      {
+        "relative_path": "alcohol/0371a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-347"
+      },
+      {
+        "relative_path": "alcohol/0375a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-351"
+      },
+      {
+        "relative_path": "alcohol/0383a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-357"
+      },
+      {
+        "relative_path": "alcohol/0386a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-360"
+      },
+      {
+        "relative_path": "alcohol/0390a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-364"
+      },
+      {
+        "relative_path": "alcohol/0402a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-374"
+      },
+      {
+        "relative_path": "alcohol/0409a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-380"
+      },
+      {
+        "relative_path": "alcohol/0413a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-384"
+      },
+      {
+        "relative_path": "alcohol/0417a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-388"
+      },
+      {
+        "relative_path": "alcohol/0420a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-391"
+      },
+      {
+        "relative_path": "alcohol/0428a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-398"
+      },
+      {
+        "relative_path": "alcohol/0431a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-400"
+      },
+      {
+        "relative_path": "alcohol/0436a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-405"
+      },
+      {
+        "relative_path": "alcohol/0449a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-414"
+      },
+      {
+        "relative_path": "alcohol/0455a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-419"
+      },
+      {
+        "relative_path": "alcohol/0458a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-422"
+      },
+      {
+        "relative_path": "alcohol/0466a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-428"
+      },
+      {
+        "relative_path": "alcohol/0469a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-431"
+      },
+      {
+        "relative_path": "alcohol/0476a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-437"
+      },
+      {
+        "relative_path": "alcohol/0481a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-441"
+      },
+      {
+        "relative_path": "alcohol/0485a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-445"
+      },
+      {
+        "relative_path": "alcohol/0494a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-454"
+      },
+      {
+        "relative_path": "alcohol/3004a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-463"
+      },
+      {
+        "relative_path": "alcohol/3011a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-469"
+      },
+      {
+        "relative_path": "alcohol/3015a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-473"
+      },
+      {
+        "relative_path": "alcohol/3020a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-478"
+      },
+      {
+        "relative_path": "alcohol/3024a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-481"
+      },
+      {
+        "relative_path": "alcohol/3032a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-488"
+      },
+      {
+        "relative_path": "alcohol/3036a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-491"
+      },
+      {
+        "relative_path": "alcohol/3041a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-496"
+      },
+      {
+        "relative_path": "alcohol/3050a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-505"
+      },
+      {
+        "relative_path": "alcohol/3053a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-508"
+      },
+      {
+        "relative_path": "alcohol/3058a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-513"
+      },
+      {
+        "relative_path": "alcohol/3062a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-517"
+      },
+      {
+        "relative_path": "alcohol/3067a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-521"
+      },
+      {
+        "relative_path": "alcohol/3075a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-526"
+      },
+      {
+        "relative_path": "alcohol/3079a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-530"
+      },
+      {
+        "relative_path": "alcohol/3085a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-535"
+      },
+      {
+        "relative_path": "alcohol/3095a.jpg",
+        "label": "alcohol",
+        "group": "hash-group-545"
+      },
+      {
+        "relative_path": "non_alcohol/0000na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-550"
+      },
+      {
+        "relative_path": "non_alcohol/0006na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-553"
+      },
+      {
+        "relative_path": "non_alcohol/0011na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-558"
+      },
+      {
+        "relative_path": "non_alcohol/0016na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-563"
+      },
+      {
+        "relative_path": "non_alcohol/0020na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-567"
+      },
+      {
+        "relative_path": "non_alcohol/0026na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-573"
+      },
+      {
+        "relative_path": "non_alcohol/0029na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-576"
+      },
+      {
+        "relative_path": "non_alcohol/0035na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-582"
+      },
+      {
+        "relative_path": "non_alcohol/0039na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-586"
+      },
+      {
+        "relative_path": "non_alcohol/0043na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-590"
+      },
+      {
+        "relative_path": "non_alcohol/0048na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-595"
+      },
+      {
+        "relative_path": "non_alcohol/0056na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-602"
+      },
+      {
+        "relative_path": "non_alcohol/0061na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-607"
+      },
+      {
+        "relative_path": "non_alcohol/0066na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-612"
+      },
+      {
+        "relative_path": "non_alcohol/0071na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-617"
+      },
+      {
+        "relative_path": "non_alcohol/0076na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-621"
+      },
+      {
+        "relative_path": "non_alcohol/0081na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-626"
+      },
+      {
+        "relative_path": "non_alcohol/0089na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-634"
+      },
+      {
+        "relative_path": "non_alcohol/0098na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-643"
+      },
+      {
+        "relative_path": "non_alcohol/0105na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-649"
+      },
+      {
+        "relative_path": "non_alcohol/0108na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-652"
+      },
+      {
+        "relative_path": "non_alcohol/0113na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-657"
+      },
+      {
+        "relative_path": "non_alcohol/0120na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-662"
+      },
+      {
+        "relative_path": "non_alcohol/0126na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-668"
+      },
+      {
+        "relative_path": "non_alcohol/0130na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-671"
+      },
+      {
+        "relative_path": "non_alcohol/0134na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-675"
+      },
+      {
+        "relative_path": "non_alcohol/0142na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-682"
+      },
+      {
+        "relative_path": "non_alcohol/0145na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-685"
+      },
+      {
+        "relative_path": "non_alcohol/0154na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-694"
+      },
+      {
+        "relative_path": "non_alcohol/0163na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-701"
+      },
+      {
+        "relative_path": "non_alcohol/0169na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-707"
+      },
+      {
+        "relative_path": "non_alcohol/0175na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-712"
+      },
+      {
+        "relative_path": "non_alcohol/0181na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-717"
+      },
+      {
+        "relative_path": "non_alcohol/0185na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-721"
+      },
+      {
+        "relative_path": "non_alcohol/0189na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-725"
+      },
+      {
+        "relative_path": "non_alcohol/0194na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-730"
+      },
+      {
+        "relative_path": "non_alcohol/0199na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-734"
+      },
+      {
+        "relative_path": "non_alcohol/0203na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-738"
+      },
+      {
+        "relative_path": "non_alcohol/0208na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-743"
+      },
+      {
+        "relative_path": "non_alcohol/0213na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-748"
+      },
+      {
+        "relative_path": "non_alcohol/0218na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-753"
+      },
+      {
+        "relative_path": "non_alcohol/0221na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-756"
+      },
+      {
+        "relative_path": "non_alcohol/0225na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-760"
+      },
+      {
+        "relative_path": "non_alcohol/0233na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-766"
+      },
+      {
+        "relative_path": "non_alcohol/0243na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-776"
+      },
+      {
+        "relative_path": "non_alcohol/0254na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-786"
+      },
+      {
+        "relative_path": "non_alcohol/0257na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-789"
+      },
+      {
+        "relative_path": "non_alcohol/0262na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-794"
+      },
+      {
+        "relative_path": "non_alcohol/0265na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-797"
+      },
+      {
+        "relative_path": "non_alcohol/0268na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-800"
+      },
+      {
+        "relative_path": "non_alcohol/0276na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-807"
+      },
+      {
+        "relative_path": "non_alcohol/0283na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-814"
+      },
+      {
+        "relative_path": "non_alcohol/0288na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-819"
+      },
+      {
+        "relative_path": "non_alcohol/0294na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-823"
+      },
+      {
+        "relative_path": "non_alcohol/0304na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-832"
+      },
+      {
+        "relative_path": "non_alcohol/0309na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-837"
+      },
+      {
+        "relative_path": "non_alcohol/0314na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-841"
+      },
+      {
+        "relative_path": "non_alcohol/0322na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-849"
+      },
+      {
+        "relative_path": "non_alcohol/0325na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-852"
+      },
+      {
+        "relative_path": "non_alcohol/0329na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-855"
+      },
+      {
+        "relative_path": "non_alcohol/0335na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-861"
+      },
+      {
+        "relative_path": "non_alcohol/0338na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-864"
+      },
+      {
+        "relative_path": "non_alcohol/0343na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-869"
+      },
+      {
+        "relative_path": "non_alcohol/0347na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-873"
+      },
+      {
+        "relative_path": "non_alcohol/0353na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-879"
+      },
+      {
+        "relative_path": "non_alcohol/0359na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-884"
+      },
+      {
+        "relative_path": "non_alcohol/0362na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-887"
+      },
+      {
+        "relative_path": "non_alcohol/0367na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-892"
+      },
+      {
+        "relative_path": "non_alcohol/0372na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-896"
+      },
+      {
+        "relative_path": "non_alcohol/0381na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-905"
+      },
+      {
+        "relative_path": "non_alcohol/0385na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-909"
+      },
+      {
+        "relative_path": "non_alcohol/0391na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-914"
+      },
+      {
+        "relative_path": "non_alcohol/0398na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-919"
+      },
+      {
+        "relative_path": "non_alcohol/0403na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-924"
+      },
+      {
+        "relative_path": "non_alcohol/0408na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-929"
+      },
+      {
+        "relative_path": "non_alcohol/0411na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-932"
+      },
+      {
+        "relative_path": "non_alcohol/0416na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-936"
+      },
+      {
+        "relative_path": "non_alcohol/0424na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-944"
+      },
+      {
+        "relative_path": "non_alcohol/0427na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-947"
+      },
+      {
+        "relative_path": "non_alcohol/0430na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-950"
+      },
+      {
+        "relative_path": "non_alcohol/0437na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-956"
+      },
+      {
+        "relative_path": "non_alcohol/0445na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-964"
+      },
+      {
+        "relative_path": "non_alcohol/0454na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-973"
+      },
+      {
+        "relative_path": "non_alcohol/0459na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-978"
+      },
+      {
+        "relative_path": "non_alcohol/0462na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-981"
+      },
+      {
+        "relative_path": "non_alcohol/0468na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-987"
+      },
+      {
+        "relative_path": "non_alcohol/0473na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-991"
+      },
+      {
+        "relative_path": "non_alcohol/0479na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-997"
+      },
+      {
+        "relative_path": "non_alcohol/0484na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1001"
+      },
+      {
+        "relative_path": "non_alcohol/0491na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1006"
+      },
+      {
+        "relative_path": "non_alcohol/0497na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1010"
+      },
+      {
+        "relative_path": "non_alcohol/3002na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1015"
+      },
+      {
+        "relative_path": "non_alcohol/3016na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1026"
+      },
+      {
+        "relative_path": "non_alcohol/3020na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1030"
+      },
+      {
+        "relative_path": "non_alcohol/3023na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1033"
+      },
+      {
+        "relative_path": "non_alcohol/3030na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1038"
+      },
+      {
+        "relative_path": "non_alcohol/3040na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1044"
+      },
+      {
+        "relative_path": "non_alcohol/3043na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1047"
+      },
+      {
+        "relative_path": "non_alcohol/3047na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1051"
+      },
+      {
+        "relative_path": "non_alcohol/3054na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1058"
+      },
+      {
+        "relative_path": "non_alcohol/3057na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1061"
+      },
+      {
+        "relative_path": "non_alcohol/3063na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1067"
+      },
+      {
+        "relative_path": "non_alcohol/3071na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1074"
+      },
+      {
+        "relative_path": "non_alcohol/3077na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1079"
+      },
+      {
+        "relative_path": "non_alcohol/3084na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1084"
+      },
+      {
+        "relative_path": "non_alcohol/3094na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1094"
+      },
+      {
+        "relative_path": "non_alcohol/3100na.jpg",
+        "label": "non_alcohol",
+        "group": "hash-group-1099"
+      }
+    ]
+  }
+}

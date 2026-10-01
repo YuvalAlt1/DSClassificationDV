@@ -1,0 +1,47 @@
+[
+  {
+    "file_name": "0055a.jpg",
+    "source_path": "alcohol/0055a.jpg",
+    "actual": "alcohol",
+    "prediction": "non_alcohol",
+    "alcohol_probability": 0.47691672431390597,
+    "strong_exact_matches": [],
+    "ocr_text": "Tyerklrn"
+  },
+  {
+    "file_name": "0119a.jpg",
+    "source_path": "alcohol/0119a.jpg",
+    "actual": "alcohol",
+    "prediction": "non_alcohol",
+    "alcohol_probability": 0.44432233776178875,
+    "strong_exact_matches": [],
+    "ocr_text": "Oremium"
+  },
+  {
+    "file_name": "0133a.jpg",
+    "source_path": "alcohol/0133a.jpg",
+    "actual": "alcohol",
+    "prediction": "non_alcohol",
+    "alcohol_probability": 0.4822571502502311,
+    "strong_exact_matches": [],
+    "ocr_text": "LEEZ DIlaS {8344, CL"
+  },
+  {
+    "file_name": "0160a.jpg",
+    "source_path": "alcohol/0160a.jpg",
+    "actual": "alcohol",
+    "prediction": "non_alcohol",
+    "alcohol_probability": 0.45670307879630423,
+    "strong_exact_matches": [],
+    "ocr_text": "da he 50817 30717 gount Inera"
+  },
+  {
+    "file_name": "0227a.jpg",
+    "source_path": "alcohol/0227a.jpg",
+    "actual": "alcohol",
+    "prediction": "non_alcohol",
+    "alcohol_probability": 0.4834697829583746,
+    "strong_exact_matches": [],
+    "ocr_text": "Ies7S"
+  }
+]
