@@ -1,4 +1,4 @@
-# DoubleVerify Alcohol-Text Classifier
+# Alcohol-Text Classifier
 
 This submission classifies images as `alcohol` or `non_alcohol` from their superimposed text. The final model uses EasyOCR and a character n-gram TF-IDF logistic-regression classifier, with strict exact-reference overrides for specific alcohol terms.
 
@@ -43,4 +43,4 @@ example.jpg,alcohol
 python -m unittest discover -s tests
 ```
 
-The methodology, error analysis, and measured results are documented in `REPORT.md`.
+The methodology, error analysis, and measured results are documented in ``.
